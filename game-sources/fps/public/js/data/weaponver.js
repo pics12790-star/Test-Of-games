@@ -1,0 +1,1 @@
+export const WORLD_VER = Object.freeze({"ak":"aae400d6e933","m4":"e0904b474581","scar":"16f0bc90aba6","mp5":"c623f27ccc2c","p90":"6fda87809ab6","shotgun":"982c4ce508a5","lmg":"025954f12c40","awp":"6a303a1b97df","pistol":"1b7a497f6b60","knife":"98fbd147a220"});

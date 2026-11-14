@@ -1,0 +1,348 @@
+{
+  "source": "tower-metrics.json",
+  "sessionId": "ff76b14f-9b76-4c97-8fed-533e2e67986f",
+  "analysis": {
+    "label": "Damage and fire-rate core + Mixed superpowers",
+    "interpretation": "Describes observed upgrade allocation; it does not prove intent, effectiveness or enjoyment.",
+    "groups": {
+      "core": {
+        "spent": 2237,
+        "purchases": 32,
+        "levels": {
+          "damage": 14,
+          "cooldown": 11,
+          "speed": 4,
+          "range": 3
+        },
+        "byUpgrade": [
+          {
+            "id": "damage",
+            "label": "Power",
+            "purchases": 14,
+            "spent": 600
+          },
+          {
+            "id": "cooldown",
+            "label": "Fire rate",
+            "purchases": 11,
+            "spent": 359
+          },
+          {
+            "id": "speed",
+            "label": "Shot speed",
+            "purchases": 4,
+            "spent": 268
+          },
+          {
+            "id": "range",
+            "label": "Reach",
+            "purchases": 3,
+            "spent": 1010
+          }
+        ]
+      },
+      "superpowers": {
+        "spent": 870,
+        "purchases": 4,
+        "levels": {
+          "splash": 2,
+          "lightning": 1,
+          "slow": 1
+        },
+        "byUpgrade": [
+          {
+            "id": "splash",
+            "label": "Blast",
+            "purchases": 2,
+            "spent": 520
+          },
+          {
+            "id": "lightning",
+            "label": "Chain",
+            "purchases": 1,
+            "spent": 200
+          },
+          {
+            "id": "slow",
+            "label": "Frost",
+            "purchases": 1,
+            "spent": 150
+          }
+        ]
+      }
+    },
+    "totalSpent": 3107,
+    "coreSpendPercent": 72,
+    "opening": [
+      "Power",
+      "Fire rate",
+      "Shot speed",
+      "Power",
+      "Fire rate",
+      "Power"
+    ],
+    "firstSuperpower": {
+      "id": "splash",
+      "round": 2,
+      "activeMs": 38779
+    },
+    "byRound": [
+      {
+        "round": 1,
+        "core": {
+          "spent": 200,
+          "sequence": [
+            {
+              "id": "damage",
+              "level": 1,
+              "activeMs": 467
+            },
+            {
+              "id": "cooldown",
+              "level": 1,
+              "activeMs": 2450
+            },
+            {
+              "id": "speed",
+              "level": 1,
+              "activeMs": 3666
+            },
+            {
+              "id": "damage",
+              "level": 2,
+              "activeMs": 6349
+            },
+            {
+              "id": "cooldown",
+              "level": 2,
+              "activeMs": 8016
+            },
+            {
+              "id": "damage",
+              "level": 3,
+              "activeMs": 9582
+            },
+            {
+              "id": "damage",
+              "level": 4,
+              "activeMs": 17998
+            },
+            {
+              "id": "cooldown",
+              "level": 3,
+              "activeMs": 18781
+            },
+            {
+              "id": "damage",
+              "level": 5,
+              "activeMs": 19298
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 0,
+          "sequence": []
+        }
+      },
+      {
+        "round": 2,
+        "core": {
+          "spent": 112,
+          "sequence": [
+            {
+              "id": "damage",
+              "level": 6,
+              "activeMs": 37096
+            },
+            {
+              "id": "damage",
+              "level": 7,
+              "activeMs": 41213
+            },
+            {
+              "id": "cooldown",
+              "level": 4,
+              "activeMs": 41562
+            },
+            {
+              "id": "cooldown",
+              "level": 5,
+              "activeMs": 48328
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 200,
+          "sequence": [
+            {
+              "id": "splash",
+              "level": 1,
+              "activeMs": 38779
+            }
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "core": {
+          "spent": 226,
+          "sequence": [
+            {
+              "id": "speed",
+              "level": 2,
+              "activeMs": 63893
+            },
+            {
+              "id": "cooldown",
+              "level": 6,
+              "activeMs": 64210
+            },
+            {
+              "id": "damage",
+              "level": 8,
+              "activeMs": 64526
+            },
+            {
+              "id": "damage",
+              "level": 9,
+              "activeMs": 65660
+            },
+            {
+              "id": "damage",
+              "level": 10,
+              "activeMs": 65893
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 200,
+          "sequence": [
+            {
+              "id": "lightning",
+              "level": 1,
+              "activeMs": 61960
+            }
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "core": {
+          "spent": 466,
+          "sequence": [
+            {
+              "id": "range",
+              "level": 1,
+              "activeMs": 81608
+            },
+            {
+              "id": "range",
+              "level": 2,
+              "activeMs": 82008
+            },
+            {
+              "id": "speed",
+              "level": 3,
+              "activeMs": 82991
+            },
+            {
+              "id": "cooldown",
+              "level": 7,
+              "activeMs": 83274
+            },
+            {
+              "id": "damage",
+              "level": 11,
+              "activeMs": 83574
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 0,
+          "sequence": []
+        }
+      },
+      {
+        "round": 5,
+        "core": {
+          "spent": 319,
+          "sequence": [
+            {
+              "id": "cooldown",
+              "level": 8,
+              "activeMs": 106989
+            },
+            {
+              "id": "damage",
+              "level": 12,
+              "activeMs": 107555
+            },
+            {
+              "id": "speed",
+              "level": 4,
+              "activeMs": 108205
+            },
+            {
+              "id": "damage",
+              "level": 13,
+              "activeMs": 116671
+            },
+            {
+              "id": "cooldown",
+              "level": 9,
+              "activeMs": 125220
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 470,
+          "sequence": [
+            {
+              "id": "slow",
+              "level": 1,
+              "activeMs": 108822
+            },
+            {
+              "id": "splash",
+              "level": 2,
+              "activeMs": 110488
+            }
+          ]
+        }
+      },
+      {
+        "round": 6,
+        "core": {
+          "spent": 914,
+          "sequence": [
+            {
+              "id": "range",
+              "level": 3,
+              "activeMs": 137085
+            },
+            {
+              "id": "cooldown",
+              "level": 10,
+              "activeMs": 157150
+            },
+            {
+              "id": "damage",
+              "level": 14,
+              "activeMs": 170532
+            },
+            {
+              "id": "cooldown",
+              "level": 11,
+              "activeMs": 231515
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 0,
+          "sequence": []
+        }
+      }
+    ],
+    "planChanges": []
+  }
+}

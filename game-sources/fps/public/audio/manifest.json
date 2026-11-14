@@ -1,0 +1,475 @@
+{
+  "weaponSamples": true,
+  "weaponSamplesAuthentic": true,
+  "weapons": {
+    "ak": [
+      "audio/weapons/ak/shot-01.wav?v=06c798dfefca",
+      "audio/weapons/ak/shot-02.wav?v=7f10b859e619",
+      "audio/weapons/ak/shot-03.wav?v=85f73762b7b1"
+    ],
+    "m4": [
+      "audio/weapons/m4/shot-01.wav?v=95111150214d",
+      "audio/weapons/m4/shot-02.wav?v=4100ab1a98aa"
+    ],
+    "mp5": [
+      "audio/weapons/mp5/shot-01.wav?v=4d0540a66d0a",
+      "audio/weapons/mp5/shot-02.wav?v=337a0e4fd962",
+      "audio/weapons/mp5/shot-03.wav?v=3ae55cbb5170"
+    ],
+    "shotgun": [
+      "audio/weapons/shotgun/nova-o17-01.wav?v=426b6ca41380",
+      "audio/weapons/shotgun/nova-o17-02.wav?v=fcdb6d33c23a"
+    ],
+    "awp": [
+      "audio/reviewed/s2.wav?v=a1dc76d31c5d"
+    ],
+    "pistol": [
+      "audio/weapons/pistol/shot-01.wav?v=b532a2f51bd5",
+      "audio/weapons/pistol/shot-02.wav?v=cd8878e18db2"
+    ],
+    "scar": [
+      "audio/weapons/m4/shot-01.wav?v=95111150214d",
+      "audio/weapons/m4/shot-02.wav?v=4100ab1a98aa"
+    ]
+  },
+  "cs": {
+    "footstepsBySurface": {
+      "concrete": [
+        "audio/footsteps/ground/step-01.wav?v=4dfde037ecbb",
+        "audio/footsteps/ground/step-02.wav?v=003f04dcba41",
+        "audio/footsteps/ground/step-03.wav?v=01fa25f36d09",
+        "audio/footsteps/ground/step-04.wav?v=cca2b80ae530",
+        "audio/footsteps/ground/step-05.wav?v=82562a5164df",
+        "audio/footsteps/ground/step-06.wav?v=aacec1249cf0"
+      ],
+      "water": [
+        "audio/footsteps/water/step-01.wav?v=656bfd74dd00",
+        "audio/footsteps/water/step-02.wav?v=a3b15a2e4bc8",
+        "audio/footsteps/water/step-03.wav?v=0e02e22c2b5c",
+        "audio/footsteps/water/step-04.wav?v=4d71f974512c"
+      ]
+    },
+    "dryFireByWeapon": {
+      "rifle": [
+        "audio/reviewed/e1.wav?v=503ce1b34355"
+      ],
+      "pistol": [
+        "audio/reviewed/e2.wav?v=d757252bd177"
+      ]
+    },
+    "weaponSwitchByClass": {
+      "rifle": [
+        "audio/reviewed/e3.wav?v=9883d306ee01"
+      ],
+      "smg": [
+        "audio/reviewed/e3.wav?v=9883d306ee01"
+      ],
+      "lmg": [
+        "audio/reviewed/e3.wav?v=9883d306ee01"
+      ],
+      "awp": [
+        "audio/reviewed/e3.wav?v=9883d306ee01"
+      ],
+      "shotgun": [
+        "audio/reviewed/e3.wav?v=9883d306ee01"
+      ],
+      "pistol": [
+        "audio/reviewed/e3.wav?v=9883d306ee01"
+      ]
+    },
+    "pickupByKind": {
+      "weapon": [
+        "audio/reviewed/e4.wav?v=0097c2372b8b"
+      ]
+    },
+    "knife": [
+      "audio/reviewed/k2.wav?v=ba34fd9756e1"
+    ],
+    "knifehit": [
+      "audio/reviewed/k4.wav?v=f4e78284e44e"
+    ],
+    "knifedeploy": [
+      "audio/reviewed/k1.wav?v=cba7f2ef48dd"
+    ],
+    "impactsBySurface": {
+      "concrete": [
+        "audio/reviewed/i2.wav?v=72bc1d4fa6f4"
+      ]
+    },
+    "characterImpact": {
+      "body": [
+        "audio/reviewed/i5.wav?v=fbf0acb26961"
+      ],
+      "armor": [
+        "audio/reviewed/i6.wav?v=3226ceadbb36"
+      ]
+    },
+    "whizz": [
+      "audio/reviewed/i9.wav?v=83b834c30fdb"
+    ],
+    "ricochet": [
+      "audio/reviewed/i10.wav?v=b841f8ef0c5f"
+    ],
+    "jump": [
+      "audio/reviewed/p1.wav?v=5ffb7f0ef8e5"
+    ],
+    "land": [
+      "audio/reviewed/p2.wav?v=2ddd1eed90fb"
+    ],
+    "uiByAction": {
+      "click": [
+        "audio/reviewed/u1.wav?v=09d70e3c0e2e"
+      ],
+      "back": [
+        "audio/reviewed/u3.wav?v=5726a41324a6"
+      ]
+    },
+    "hitmark": [
+      "audio/reviewed/u4.wav?v=058d12370a4f"
+    ],
+    "roundwin": [
+      "audio/reviewed/u7.wav?v=4c2801c295f9"
+    ],
+    "roundlose": [
+      "audio/reviewed/u8.wav?v=a19460f37928"
+    ],
+    "killconfirm": [
+      "audio/approved-voices/c1.wav?v=39b5b4e4f398"
+    ],
+    "respawn": [
+      "audio/approved-voices/c3.wav?v=4251499749e2"
+    ],
+    "bolt": [
+      "audio/reviewed/R4-3-W_15.wav?v=593dfe9d859a"
+    ]
+  },
+  "reloadByWeapon": {
+    "ak": {
+      "normal": [
+        {
+          "at": 0.22,
+          "samples": [
+            "audio/reloads/ak/mag-out.wav?v=9f15cba87f33"
+          ]
+        },
+        {
+          "at": 0.66,
+          "samples": [
+            "audio/reloads/ak/mag-in.wav?v=e18a670aa59b"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.2,
+          "samples": [
+            "audio/reloads/ak/mag-out.wav?v=9f15cba87f33"
+          ]
+        },
+        {
+          "at": 0.5,
+          "samples": [
+            "audio/reloads/ak/mag-in.wav?v=e18a670aa59b"
+          ]
+        },
+        {
+          "at": 0.72,
+          "samples": [
+            "audio/reloads/ak/bolt-pull-01.wav?v=5ec07ca35061",
+            "audio/reloads/ak/bolt-pull-02.wav?v=f3865f86d921"
+          ]
+        },
+        {
+          "at": 0.86,
+          "samples": [
+            "audio/reloads/ak/bolt-release.wav?v=024e30eba990"
+          ]
+        }
+      ]
+    },
+    "m4": {
+      "normal": [
+        {
+          "at": 0.1458,
+          "samples": [
+            "audio/reviewed/R1-1-D_3.wav?v=1d18471b2d04"
+          ]
+        },
+        {
+          "at": 0.5083,
+          "samples": [
+            "audio/reviewed/R1-2-D_4.wav?v=e3238d9af794"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.1458,
+          "samples": [
+            "audio/reviewed/R1-1-D_3.wav?v=1d18471b2d04"
+          ]
+        },
+        {
+          "at": 0.5083,
+          "samples": [
+            "audio/reviewed/R1-2-D_4.wav?v=e3238d9af794"
+          ]
+        },
+        {
+          "at": 0.7708,
+          "samples": [
+            "audio/reviewed/R1-3-D_14.wav?v=ff7298db0809"
+          ]
+        }
+      ]
+    },
+    "scar": {
+      "normal": [
+        {
+          "at": 0.1458,
+          "samples": [
+            "audio/reviewed/R1-1-D_3.wav?v=1d18471b2d04"
+          ]
+        },
+        {
+          "at": 0.5083,
+          "samples": [
+            "audio/reviewed/R1-2-D_4.wav?v=e3238d9af794"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.1458,
+          "samples": [
+            "audio/reviewed/R1-1-D_3.wav?v=1d18471b2d04"
+          ]
+        },
+        {
+          "at": 0.5083,
+          "samples": [
+            "audio/reviewed/R1-2-D_4.wav?v=e3238d9af794"
+          ]
+        },
+        {
+          "at": 0.7708,
+          "samples": [
+            "audio/reviewed/R1-3-D_14.wav?v=ff7298db0809"
+          ]
+        }
+      ]
+    },
+    "mp5": {
+      "normal": [
+        {
+          "at": 0.1273,
+          "samples": [
+            "audio/reviewed/R2-1-G_9.wav?v=f409fe4098d6"
+          ]
+        },
+        {
+          "at": 0.4773,
+          "samples": [
+            "audio/reviewed/R2-2-G_8.wav?v=dd429a66e80e"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.1273,
+          "samples": [
+            "audio/reviewed/R2-1-G_9.wav?v=f409fe4098d6"
+          ]
+        },
+        {
+          "at": 0.4773,
+          "samples": [
+            "audio/reviewed/R2-2-G_8.wav?v=dd429a66e80e"
+          ]
+        },
+        {
+          "at": 0.75,
+          "samples": [
+            "audio/reviewed/R2-3-G_10.wav?v=54136d205bdb"
+          ]
+        }
+      ]
+    },
+    "shotgun": {
+      "normal": [
+        {
+          "at": 0.0833,
+          "samples": [
+            "audio/reviewed/R3-1-O_3.wav?v=f67495fda329"
+          ]
+        },
+        {
+          "at": 0.3167,
+          "samples": [
+            "audio/reviewed/R3-2-O_3.wav?v=f67495fda329"
+          ]
+        },
+        {
+          "at": 0.55,
+          "samples": [
+            "audio/reviewed/R3-3-O_3.wav?v=f67495fda329"
+          ]
+        },
+        {
+          "at": 0.7667,
+          "samples": [
+            "audio/reviewed/R3-4-O_6.wav?v=fbbc18bced6c"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.0833,
+          "samples": [
+            "audio/reviewed/R3-1-O_3.wav?v=f67495fda329"
+          ]
+        },
+        {
+          "at": 0.3167,
+          "samples": [
+            "audio/reviewed/R3-2-O_3.wav?v=f67495fda329"
+          ]
+        },
+        {
+          "at": 0.55,
+          "samples": [
+            "audio/reviewed/R3-3-O_3.wav?v=f67495fda329"
+          ]
+        },
+        {
+          "at": 0.7667,
+          "samples": [
+            "audio/reviewed/R3-4-O_6.wav?v=fbbc18bced6c"
+          ]
+        }
+      ]
+    },
+    "awp": {
+      "normal": [
+        {
+          "at": 0.0968,
+          "samples": [
+            "audio/reviewed/R4-1-W_3.wav?v=dc37a70b5d50"
+          ]
+        },
+        {
+          "at": 0.4355,
+          "samples": [
+            "audio/reviewed/R4-2-W_4.wav?v=892c1b1fad16"
+          ]
+        },
+        {
+          "at": 0.6774,
+          "samples": [
+            "audio/reviewed/R4-3-W_15.wav?v=593dfe9d859a"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.0968,
+          "samples": [
+            "audio/reviewed/R4-1-W_3.wav?v=dc37a70b5d50"
+          ]
+        },
+        {
+          "at": 0.4355,
+          "samples": [
+            "audio/reviewed/R4-2-W_4.wav?v=892c1b1fad16"
+          ]
+        },
+        {
+          "at": 0.6774,
+          "samples": [
+            "audio/reviewed/R4-3-W_15.wav?v=593dfe9d859a"
+          ]
+        }
+      ]
+    },
+    "pistol": {
+      "normal": [
+        {
+          "at": 0.0937,
+          "samples": [
+            "audio/reviewed/R5-1-A_3.wav?v=c3b46e361db4"
+          ]
+        },
+        {
+          "at": 0.425,
+          "samples": [
+            "audio/reviewed/R5-2-A_4.wav?v=40ed3d56fa78"
+          ]
+        }
+      ],
+      "empty": [
+        {
+          "at": 0.0937,
+          "samples": [
+            "audio/reviewed/R5-1-A_3.wav?v=c3b46e361db4"
+          ]
+        },
+        {
+          "at": 0.425,
+          "samples": [
+            "audio/reviewed/R5-2-A_4.wav?v=40ed3d56fa78"
+          ]
+        },
+        {
+          "at": 0.7125,
+          "samples": [
+            "audio/reviewed/R5-3-A_15.wav?v=218de6dcfa32"
+          ]
+        }
+      ]
+    }
+  },
+  "characterPhysical": {
+    "byCharacter": {
+      "trapfunk": "male"
+    },
+    "profiles": {
+      "male": {
+        "hurt": [
+          "audio/reviewed/pain-01.wav?v=9b13791c0700",
+          "audio/reviewed/pain-02.wav?v=b746c8ab52fc",
+          "audio/reviewed/pain-03.wav?v=fe22351ea5ce"
+        ],
+        "death": [
+          "audio/reviewed/death-third-grunt.wav?v=da438b83035b"
+        ],
+        "rate": 1
+      }
+    }
+  },
+  "general": {
+    "headshot": [
+      "audio/approved-voices/w1.wav?v=697e7615c0f9"
+    ],
+    "doublekill": [
+      "audio/approved-voices/w2.wav?v=a1d683010d3c"
+    ],
+    "triplekill": [
+      "audio/approved-voices/w3.wav?v=62046879de6a"
+    ],
+    "start": [
+      "audio/approved-voices/w4.wav?v=7dc21e8c12b8"
+    ],
+    "roundwin": [
+      "audio/approved-voices/w5.wav?v=58e8c541f04b"
+    ],
+    "roundlose": [
+      "audio/approved-voices/w6.wav?v=ca1d26153ab2"
+    ],
+    "ready": [
+      "audio/approved-voices/m1.wav?v=94f31daa6931"
+    ],
+    "go": [
+      "audio/approved-voices/m5.wav?v=3706c6a65b04"
+    ]
+  }
+}

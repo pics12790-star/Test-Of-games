@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "module": "none",
+    "lib": ["es2017", "dom"],
+    "types": [],
+    "outFile": "./dist/app.js",
+    "strict": true,
+    "noEmitOnError": true,
+    "inlineSourceMap": true,
+    "inlineSources": true
+  },
+  "include": ["src/**/*.ts"]
+}

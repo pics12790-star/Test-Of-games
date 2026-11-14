@@ -1,0 +1,1 @@
+{"estados": ["idle", "walk", "run", "shoot", "death", "crouch", "crouchwalk", "jump"], "opcionais": ["idle1h", "walk1h", "walkfire"], "clipes": {"mixamo": ["idle", "walk", "run", "shoot", "death", "crouch", "crouchwalk", "jump", "idle1h", "walk1h", "walkfire"], "trapfunk": ["idle", "walk", "run", "shoot", "death", "crouch", "crouchwalk", "jump", "idle1h", "walk1h", "walkfire"]}}

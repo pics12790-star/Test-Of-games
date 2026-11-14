@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "S2",
+    "file": "audio/reviewed/s2.wav",
+    "sources": [
+      {
+        "creator": "qubodup",
+        "url": "https://freesound.org/people/qubodup/sounds/182051/",
+        "source": "Freesound - Sniper Rifle Shot Sound Effect by qubodup",
+        "quality": "Freesound HQ preview; original download requires login",
+        "trim": [
+          0,
+          1.9497291666666667
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E1",
+    "file": "audio/reviewed/e1.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_16.wav",
+        "trim": [
+          0.36,
+          0.45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E2",
+    "file": "audio/reviewed/e2.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_19.wav",
+        "trim": [
+          0.69,
+          0.78
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E3",
+    "file": "audio/reviewed/e3.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "OGG\\clothBelt.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.04,
+          0.66
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E4",
+    "file": "audio/reviewed/e4.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "OGG\\handleSmallLeather.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.06,
+          0.24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K1",
+    "file": "audio/reviewed/k1.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "OGG\\drawKnife1.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.06,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K2",
+    "file": "audio/reviewed/k2.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "OGG\\knifeSlice.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.07,
+          0.4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K4",
+    "file": "audio/reviewed/k4.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "OGG\\chop.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.04,
+          0.17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I2",
+    "file": "audio/reviewed/i2.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "source": "Audio\\impactGeneric_light_001.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.07
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I5",
+    "file": "audio/reviewed/i5.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "source": "Audio\\impactPunch_medium_000.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I6",
+    "file": "audio/reviewed/i6.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "source": "Audio\\impactPlate_light_000.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I9",
+    "file": "audio/reviewed/i9.wav",
+    "sources": [
+      {
+        "creator": "GO_s0unds123",
+        "url": "https://freesound.org/people/GO_s0unds123/sounds/730351/",
+        "source": "Freesound - Bullet Fly By by GO_s0unds123",
+        "quality": "Freesound HQ preview; original download requires login",
+        "trim": [
+          3.002,
+          3.31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I10",
+    "file": "audio/reviewed/i10.wav",
+    "sources": [
+      {
+        "creator": "cedarstudios",
+        "url": "https://freesound.org/people/cedarstudios/sounds/148840/",
+        "source": "Freesound - ricochet.mp3 by cedarstudios",
+        "quality": "Freesound HQ preview; original download requires login",
+        "trim": [
+          0,
+          1.7773958333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "file": "audio/reviewed/p1.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "OGG\\cloth1.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.06,
+          0.54
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "file": "audio/reviewed/p2.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "source": "Audio\\footstep_concrete_002.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.06
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U1",
+    "file": "audio/reviewed/u1.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "Audio\\click_001.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.06
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U3",
+    "file": "audio/reviewed/u3.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "Audio\\back_001.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.061
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U4",
+    "file": "audio/reviewed/u4.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "Audio\\tick_001.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.045
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U7",
+    "file": "audio/reviewed/u7.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "Audio\\confirmation_001.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U8",
+    "file": "audio/reviewed/u8.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "Audio\\error_003.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U9",
+    "file": "audio/reviewed/u9.wav",
+    "sources": [
+      {
+        "creator": "Kenney",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "Audio\\switch_002.ogg",
+        "quality": "Original pack file",
+        "trim": [
+          0.0,
+          0.18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R1",
+    "file": "audio/reviewed/R1-1-D_3.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_3.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  detach empty mag",
+        "trim": [
+          5.72,
+          6.0
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_4.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  insert loaded mag",
+        "trim": [
+          1.25,
+          1.39
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_14.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  full rack loaded mag",
+        "trim": [
+          0.54,
+          0.81
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R1",
+    "file": "audio/reviewed/R1-2-D_4.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_3.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  detach empty mag",
+        "trim": [
+          5.72,
+          6.0
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_4.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  insert loaded mag",
+        "trim": [
+          1.25,
+          1.39
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_14.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  full rack loaded mag",
+        "trim": [
+          0.54,
+          0.81
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R1",
+    "file": "audio/reviewed/R1-3-D_14.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_3.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  detach empty mag",
+        "trim": [
+          5.72,
+          6.0
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_4.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  insert loaded mag",
+        "trim": [
+          1.25,
+          1.39
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "AR-15/D_14.wav",
+        "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45,  full rack loaded mag",
+        "trim": [
+          0.54,
+          0.81
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2",
+    "file": "audio/reviewed/R2-1-G_9.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_9.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  detach empty mag",
+        "trim": [
+          1.2,
+          1.29
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_8.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  insert empty mag",
+        "trim": [
+          0.36,
+          0.59
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_10.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  lock back bolt empty mag",
+        "trim": [
+          0.22,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2",
+    "file": "audio/reviewed/R2-2-G_8.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_9.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  detach empty mag",
+        "trim": [
+          1.2,
+          1.29
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_8.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  insert empty mag",
+        "trim": [
+          0.36,
+          0.59
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_10.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  lock back bolt empty mag",
+        "trim": [
+          0.22,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2",
+    "file": "audio/reviewed/R2-3-G_10.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_9.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  detach empty mag",
+        "trim": [
+          1.2,
+          1.29
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_8.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  insert empty mag",
+        "trim": [
+          0.36,
+          0.59
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Carl Gustav M45_Swedish K/G_10.wav",
+        "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm,  lock back bolt empty mag",
+        "trim": [
+          0.22,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R3",
+    "file": "audio/reviewed/R3-1-O_3.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_6.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  full cycle loaded mag",
+        "trim": [
+          1.02,
+          1.48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R3",
+    "file": "audio/reviewed/R3-2-O_3.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_6.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  full cycle loaded mag",
+        "trim": [
+          1.02,
+          1.48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R3",
+    "file": "audio/reviewed/R3-3-O_3.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_6.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  full cycle loaded mag",
+        "trim": [
+          1.02,
+          1.48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R3",
+    "file": "audio/reviewed/R3-4-O_6.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_3.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  load mag",
+        "trim": [
+          14.78,
+          15.34
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Nova/O_6.wav",
+        "description": "Benelli, Nova, shotgun, pump action, 12 gauge,  full cycle loaded mag",
+        "trim": [
+          1.02,
+          1.48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4",
+    "file": "audio/reviewed/R4-1-W_3.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_3.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, detach unloaded mag",
+        "trim": [
+          1.1,
+          1.26
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_4.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, insert loaded mag",
+        "trim": [
+          1.2,
+          1.28
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_15.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, full cycle empty mag",
+        "trim": [
+          0.72,
+          1.2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4",
+    "file": "audio/reviewed/R4-2-W_4.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_3.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, detach unloaded mag",
+        "trim": [
+          1.1,
+          1.26
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_4.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, insert loaded mag",
+        "trim": [
+          1.2,
+          1.28
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_15.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, full cycle empty mag",
+        "trim": [
+          0.72,
+          1.2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4",
+    "file": "audio/reviewed/R4-3-W_15.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_3.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, detach unloaded mag",
+        "trim": [
+          1.1,
+          1.26
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_4.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, insert loaded mag",
+        "trim": [
+          1.2,
+          1.28
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "Tikka/W_15.wav",
+        "description": "Tikka Model T3, rifle, bolt action, .30-06, full cycle empty mag",
+        "trim": [
+          0.72,
+          1.2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R5",
+    "file": "audio/reviewed/R5-1-A_3.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_3.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, detatch empty mag",
+        "trim": [
+          1.14,
+          1.46
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_4.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, insert loaded mag",
+        "trim": [
+          0.89,
+          0.99
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_15.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, drop slide",
+        "trim": [
+          0.95,
+          1.06
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R5",
+    "file": "audio/reviewed/R5-2-A_4.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_3.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, detatch empty mag",
+        "trim": [
+          1.14,
+          1.46
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_4.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, insert loaded mag",
+        "trim": [
+          0.89,
+          0.99
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_15.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, drop slide",
+        "trim": [
+          0.95,
+          1.06
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R5",
+    "file": "audio/reviewed/R5-3-A_15.wav",
+    "sources": [
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_3.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, detatch empty mag",
+        "trim": [
+          1.14,
+          1.46
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_4.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, insert loaded mag",
+        "trim": [
+          0.89,
+          0.99
+        ]
+      },
+      {
+        "creator": "Ben Jaszczak et al.",
+        "url": "https://opengameart.org/node/21826",
+        "source": "1911/A_15.wav",
+        "description": "1911, handgun, pistol, semi automatic, .45, drop slide",
+        "trim": [
+          0.95,
+          1.06
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "file": "audio/reviewed/pain-01.wav",
+    "sourceGrunt": 1,
+    "trim": {
+      "start": 1.105,
+      "end": 2.2,
+      "peak": 0.104
+    },
+    "sources": [
+      {
+        "creator": "unfa",
+        "url": "https://freesound.org/people/unfa/sounds/610998/",
+        "source": "hurt",
+        "quality": "Freesound HQ preview"
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "file": "audio/reviewed/pain-02.wav",
+    "sourceGrunt": 2,
+    "trim": {
+      "start": 4.89,
+      "end": 6.095,
+      "peak": 0.138
+    },
+    "sources": [
+      {
+        "creator": "unfa",
+        "url": "https://freesound.org/people/unfa/sounds/610998/",
+        "source": "hurt",
+        "quality": "Freesound HQ preview"
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "file": "audio/reviewed/pain-03.wav",
+    "sourceGrunt": 4,
+    "trim": {
+      "start": 10.395,
+      "end": 11.3,
+      "peak": 0.095
+    },
+    "sources": [
+      {
+        "creator": "unfa",
+        "url": "https://freesound.org/people/unfa/sounds/610998/",
+        "source": "hurt",
+        "quality": "Freesound HQ preview"
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "file": "audio/reviewed/death-third-grunt.wav",
+    "sourceGrunt": 3,
+    "trim": {
+      "start": 7.13,
+      "end": 8.265,
+      "peak": 0.122
+    },
+    "sources": [
+      {
+        "creator": "unfa",
+        "url": "https://freesound.org/people/unfa/sounds/610998/",
+        "source": "hurt",
+        "quality": "Freesound HQ preview"
+      }
+    ]
+  }
+]

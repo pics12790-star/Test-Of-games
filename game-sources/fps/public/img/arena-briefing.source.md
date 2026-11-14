@@ -1,0 +1,1 @@
+Rendered from the existing Pool Deathmatch arena with its own Three.js renderer. Static camera (0,5,13) aimed at (0,0,-6). Captured without HUD; resized to1600px and encodedWebP. Existing game asset notices continue to apply. No generated third-party artwork.

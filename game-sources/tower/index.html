@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25251f">
+  <meta name="description" content="Hold the last keep against the creatures of the borderlands. A parchment-map tower defense.">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg?v=3">
+  <title>The Last Keep</title>
+</head>
+<body>
+  <main id="game-container">
+    <canvas id="gameCanvas" tabindex="0" aria-label="Conquest map. The keep attacks automatically. The moat marks attack reach."></canvas>
+    <section id="boss-hud" class="boss-hud" aria-label="The Iron Warden" hidden>
+      <div class="boss-heading"><strong>The Iron Warden</strong><span id="boss-phase">Approaching</span></div>
+      <div id="boss-health" class="boss-health" role="progressbar" aria-label="Boss health" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i id="boss-health-fill"></i></div>
+      <p id="boss-intent" role="status" aria-live="polite"></p>
+    </section>
+    <div class="map-caption" aria-hidden="true"><span>Terræ Incognitæ</span><small>A chronicle of siege &amp; shadow</small></div>
+    <section id="playback-controls" class="state-banner" hidden aria-label="Battle state">
+      <output id="game-status" role="status"></output>
+      <button id="resume-game" type="button" hidden>Return to battle</button>
+      <button id="open-catalogue" type="button" title="Enemy catalogue (C)">Enemy catalogue</button>
+      <button id="restart-game" type="button" title="Restart campaign (R)" hidden>Restart campaign</button>
+      <button id="retry-level" type="button" hidden>Retry siege</button>
+      <button id="fallen-restart" type="button" hidden>Begin again</button>
+    </section>
+    <section class="armory" aria-label="Battle controls and keep upgrades">
+      <div class="battle-strip">
+      <div class="wave-resource"><span id="hud-level">Round 1 / 6</span><strong id="hud-wave">Wave 0 / 3</strong><div class="wave-track" role="progressbar" aria-label="Wave progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><i id="wave-fill"></i></div></div>
+        <nav class="battle-actions" aria-label="Game controls">
+          <button id="sound-game" type="button" aria-pressed="true">Sound on</button>
+          <button id="pause-game" type="button" title="Pause or resume (P)">Pause</button>
+        </nav>
+      </div>
+      <div class="armory-resources" aria-label="Resources">
+        <div class="resource resource-coins" aria-label="150 coins"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg><strong id="hud-coins">150</strong></div>
+        <div class="resource resource-lives" aria-label="3 lives"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><strong id="hud-lives">3</strong></div>
+      </div>
+      <div id="upgrade-list" class="upgrade-list"></div>
+      <output id="purchase-feedback" class="purchase-feedback" role="status" aria-live="polite"></output>
+    </section>
+    <dialog id="enemy-catalogue" class="enemy-catalogue" aria-labelledby="catalogue-title">
+      <div class="catalogue-heading"><div><h2 id="catalogue-title">The Ashen Host</h2><p>Know the enemy. Plan your fortifications.</p></div><button id="catalogue-close" type="button" aria-label="Close enemy catalogue">Close</button></div>
+      <div class="catalogue-content"><ol id="enemy-index" class="enemy-index"></ol></div>
+    </dialog>
+    <dialog id="briefing" aria-labelledby="briefing-title">
+      <span class="briefing-mark" aria-hidden="true">♜</span>
+      <p class="briefing-prelude">A dispatch from the borderlands</p>
+      <h2 id="briefing-title">Hold the last keep.</h2>
+      <p>Strange things are marching out of the wilds. The keep is all that stands between them and the kingdom.</p>
+      <ol><li>The keep fires automatically at nearby enemies.</li><li>Spend earned coins on fortifications below.</li><li>The moat marks your reach. Survive six rounds and defeat the Warden.</li></ol>
+      <button id="briefing-catalogue" class="catalogue-link" type="button">Meet the enemies</button>
+      <button id="begin-game" class="primary" type="button">Take command <span aria-hidden="true">→</span></button>
+    </dialog>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+

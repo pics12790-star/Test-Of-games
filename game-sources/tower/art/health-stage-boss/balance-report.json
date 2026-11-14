@@ -1,0 +1,78 @@
+[
+  {
+    "angle": 0,
+    "outcome": "VICTORY",
+    "lives": 3,
+    "retries": 0,
+    "combatSeconds": 70.89999999999979,
+    "maxEscorts": 25,
+    "maxWaves": 6,
+    "charged": true,
+    "upgrades": {
+      "damage": 15,
+      "cooldown": 14,
+      "speed": 4,
+      "range": 3,
+      "splash": 2,
+      "lightning": 1,
+      "slow": 1
+    }
+  },
+  {
+    "angle": 1.5707963267948966,
+    "outcome": "VICTORY",
+    "lives": 3,
+    "retries": 0,
+    "combatSeconds": 70.28333333333573,
+    "maxEscorts": 25,
+    "maxWaves": 6,
+    "charged": true,
+    "upgrades": {
+      "damage": 15,
+      "cooldown": 14,
+      "speed": 4,
+      "range": 3,
+      "splash": 2,
+      "lightning": 1,
+      "slow": 1
+    }
+  },
+  {
+    "angle": 3.141592653589793,
+    "outcome": "VICTORY",
+    "lives": 3,
+    "retries": 0,
+    "combatSeconds": 70.89999999999979,
+    "maxEscorts": 25,
+    "maxWaves": 6,
+    "charged": true,
+    "upgrades": {
+      "damage": 15,
+      "cooldown": 14,
+      "speed": 4,
+      "range": 3,
+      "splash": 2,
+      "lightning": 1,
+      "slow": 1
+    }
+  },
+  {
+    "angle": 4.71238898038469,
+    "outcome": "VICTORY",
+    "lives": 3,
+    "retries": 0,
+    "combatSeconds": 70.48333333333579,
+    "maxEscorts": 25,
+    "maxWaves": 6,
+    "charged": true,
+    "upgrades": {
+      "damage": 15,
+      "cooldown": 14,
+      "speed": 4,
+      "range": 3,
+      "splash": 2,
+      "lightning": 1,
+      "slow": 1
+    }
+  }
+]

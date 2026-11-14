@@ -1,0 +1,79 @@
+{
+  "sheets": [
+    {
+      "role": "soldier",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 2122409,
+      "webpBytes": 882542,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 1013713
+    },
+    {
+      "role": "hound",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 1781210,
+      "webpBytes": 636992,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 1138193
+    },
+    {
+      "role": "skitter",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 1913771,
+      "webpBytes": 790902,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 1021063
+    },
+    {
+      "role": "carrier",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 2298579,
+      "webpBytes": 1071974,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 869338
+    },
+    {
+      "role": "berserker",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 2235646,
+      "webpBytes": 1016526,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 881954
+    },
+    {
+      "role": "shieldbearer",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 2248971,
+      "webpBytes": 1135318,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 723867
+    },
+    {
+      "role": "warden",
+      "width": 1536,
+      "height": 1024,
+      "pngBytes": 2268803,
+      "webpBytes": 1168116,
+      "alphaErrors": 0,
+      "visibleColorErrors": 0,
+      "transparentPixels": 726259
+    }
+  ],
+  "totals": {
+    "pngBytes": 14869389,
+    "webpBytes": 6702370,
+    "savingsPercent": 54.92504769362077
+  }
+}

@@ -1,0 +1,66 @@
+/* Settled terminal output after the takeover; scoring remains in ending-data. */
+#takeover-ending:has(.console-report){background:#030704;color:#bad9b6}
+#takeover-ending .console-report{--console-ink:#b6efab;max-width:1680px;min-height:100dvh;padding:22px 28px 110px;font:13px/1.6 Consolas,'Courier New',monospace;position:relative;isolation:isolate}
+#takeover-ending .console-report:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;background:repeating-linear-gradient(0deg,transparent 0,transparent 3px,#0003 3px,#0003 4px);opacity:.3}
+#takeover-ending .console-report .intercept-report-header{border-color:#38513a;padding:12px 0 20px;align-items:center;gap:20px}
+#takeover-ending .console-report h1{font:600 clamp(24px,3vw,42px)/1.15 Consolas,monospace;letter-spacing:.04em;color:#c1f3b9;margin:0}
+#takeover-ending .console-report .report-head-actions{font-family:inherit;gap:8px;align-items:flex-end}
+#takeover-ending .console-report .intercept-indicator,#takeover-ending .console-report .report-updated{font:11px/1.4 Consolas,monospace;color:#9dbc96}
+#takeover-ending .console-report .intercept-indicator:before{background:#c65f57}
+#takeover-ending .console-report button{font-family:inherit;border-radius:0;color:#bad9b6;border-color:#456346;background:transparent;box-shadow:none}
+#takeover-ending .console-report button:hover{color:#dbffd3;background:#122015;border-color:#a0cf96}
+#takeover-ending .console-report button:focus-visible,#takeover-ending .console-report summary:focus-visible{outline:2px solid #c1f3b9;outline-offset:3px}
+#takeover-ending .console-report .dossier-actions button{font-size:11px;min-height:32px;padding:6px 10px}
+#takeover-ending .console-report .dossier-actions .return-games{background:#132517;color:#c1f3b9;border-color:#587950}
+#takeover-ending .console-report .dossier-actions .return-games:hover{background:#203c25}
+#takeover-ending .console-report .report-overview{grid-template-columns:180px 145px minmax(0,1fr);border-color:#263c29;gap:24px;padding:17px 0}
+#takeover-ending .console-report .report-overview strong{font:20px Consolas,monospace;color:#c1f3b9}
+#takeover-ending .console-report .report-overview>div>span,#takeover-ending .console-report .report-overview p,#takeover-ending .console-report .report-overview small{font:12px/1.6 Consolas,monospace;color:#9dbc96}
+#takeover-ending .console-report .intercept-report-main{display:grid;grid-template-columns:160px minmax(0,1.15fr) minmax(330px,1fr);gap:25px;padding:24px 0;align-items:start}
+#takeover-ending .console-report .console-trace{border-right:1px solid #38513a;padding:5px 15px 30px 0;font-size:11px;color:#7fa179;overflow-wrap:anywhere;align-self:stretch}
+#takeover-ending .console-report .console-trace p{margin:7px 0}
+#takeover-ending .console-report .console-trace>span{color:#b4d2ac}
+#takeover-ending .console-report .intercept-chart{padding:0;min-width:0}
+#takeover-ending .console-report .chart-caption{font:12px/1.5 Consolas,monospace;color:#bddfb4;display:flex;flex-wrap:wrap;gap:8px}
+#takeover-ending .console-report .chart-caption>span:last-child{font:10px Consolas,monospace;color:#90ab89}
+#takeover-ending .console-report .intercept-radar{max-height:530px}
+#takeover-ending .console-report .intercept-grid,#takeover-ending .console-report .intercept-axis{stroke:#39523a}
+#takeover-ending .console-report .intercept-area{fill:#a5e59619;stroke:#a5e596;animation:none}
+#takeover-ending .console-report .intercept-segment{stroke:#a5e596}
+#takeover-ending .console-report .intercept-dot{fill:#c1f3b9;stroke:#030704}
+#takeover-ending .console-report .intercept-dot.chosen{fill:#fff2bf}
+#takeover-ending .console-report .intercept-axis-name{font:13px Consolas,monospace;fill:#b9ddb0}
+#takeover-ending .console-report .intercept-axis-genre{font:11px Consolas,monospace;fill:#8dad85}
+#takeover-ending .console-report .intercept-scale{fill:#8dad85}
+#takeover-ending .console-report .missing-note{font:11px/1.6 Consolas,monospace;color:#96b18e}
+#takeover-ending .console-report .intercept-detail{padding:0;grid-column:auto;border-left:1px solid #38513a;padding-left:24px}
+#takeover-ending .console-report .signal-tabs{display:flex;flex-direction:column;border:0;gap:0;grid-row:auto}
+#takeover-ending .console-report .signal-tabs button{padding:12px 9px;min-height:62px;border:0;border-bottom:1px solid #263c29;gap:12px;font:15px/1.5 Consolas,monospace}
+#takeover-ending .console-report .signal-tabs button[aria-pressed=true]{background:#122015;box-shadow:inset 2px 0 #a5e596}
+#takeover-ending .console-report .signal-tabs img{display:none}
+#takeover-ending .console-report .signal-tabs b{font:20px Consolas,monospace;color:#c1f3b9}
+#takeover-ending .console-report .signal-tabs small{font:11px/1.5 Consolas,monospace;color:#92ae89}
+#takeover-ending .console-report .signal-tabs b small{font-size:10px}
+#takeover-ending .console-report .console-log{padding:14px 8px;color:#93b08b;font-size:11px;border-bottom:1px solid #38513a}
+#takeover-ending .console-report .console-log p{margin:4px 0}
+#takeover-ending .console-report .console-log p:last-child{color:#c1f3b9}
+#takeover-ending .console-report .console-inspection>summary{padding:14px 8px;font:12px/1.5 Consolas,monospace;color:#bddfb4;cursor:pointer}
+#takeover-ending .console-report .signal-reading{display:block;padding:10px 8px}
+#takeover-ending .console-report .signal-title{border-color:#38513a}
+#takeover-ending .console-report .signal-title h2{font:20px/1.4 Consolas,monospace;color:#c1f3b9}
+#takeover-ending .console-report .signal-title>span,#takeover-ending .console-report .signal-strength>span,#takeover-ending .console-report .signal-strength p,#takeover-ending .console-report .signal-evidence{font:12px/1.6 Consolas,monospace;color:#a1bc99}
+#takeover-ending .console-report .signal-strength{margin:18px 0}
+#takeover-ending .console-report .signal-strength h3{font:22px/1.25 Consolas,monospace;color:#c1f3b9}
+#takeover-ending .console-report .signal-bars>div,#takeover-ending .console-report .signal-bars b{font:11px/1.5 Consolas,monospace;color:#b4d2ac}
+#takeover-ending .console-report .signal-bars i{background:#1c3020}
+#takeover-ending .console-report .signal-bars u{background:#9bcc8d}
+#takeover-ending .console-report .dossier-history{border-color:#38513a}
+#takeover-ending .console-report .dossier-history summary{font:12px/1.5 Consolas,monospace;color:#b4d2ac}
+#takeover-ending .console-report .attempt-comparison dt{color:#9dbc96}
+#takeover-ending .console-report .attempt-comparison dd{color:#c1f3b9}
+#takeover-ending .console-report .intercept-report-footer{border-color:#38513a;margin-top:0}
+#takeover-ending .console-report .report-footnote{font:11px/1.6 Consolas,monospace;color:#93b08b}
+#takeover-ending .console-report .alex-reveal{background:#0d180e;border-color:#567950;font-family:Consolas,monospace}
+#takeover-ending .console-report .alex-reveal p{color:#bad9b6}
+@media(max-width:1150px){#takeover-ending .console-report .intercept-report-main{grid-template-columns:minmax(0,1fr) minmax(320px,1fr)}#takeover-ending .console-report .console-trace{display:none}}
+@media(max-width:760px){#takeover-ending .console-report{padding:22px 16px 110px}#takeover-ending .console-report .intercept-report-main{grid-template-columns:minmax(0,1fr)}#takeover-ending .console-report .intercept-detail{border-left:0;border-top:1px solid #38513a;padding:20px 0 0}#takeover-ending .console-report .report-overview{grid-template-columns:1fr 1fr}#takeover-ending .console-report .report-overview p{grid-column:1/-1}#takeover-ending .console-report .report-head-actions{align-items:flex-start}#takeover-ending .console-report .signal-tabs button{font-size:14px}}

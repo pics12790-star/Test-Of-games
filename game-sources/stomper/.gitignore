@@ -1,0 +1,4 @@
+.import/
+*.translation
+.mono/
+# The tested web export and portable export preset are intentionally committed.

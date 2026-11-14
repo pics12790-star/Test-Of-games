@@ -1,0 +1,148 @@
+@font-face{font-family:Console;src:url('assets/console/barlow-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Console;src:url('assets/console/barlow-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Instrument;src:url('assets/console/instrument.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#ded8b7;--muted:#c7c3a8;--enamel:#151a13;--glass:#0c130f;--key:#b4af8c}
+html{min-height:100%;background:#182435}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:16px;background:#182435 url('assets/underwater-scene.webp') center/cover fixed no-repeat;color:var(--ink);font:400 17px/1.35 Console,'Arial Narrow',sans-serif}
+::selection{background:#c2bd8d;color:#131910}
+button,a,summary{-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+button{font:600 19px/1.1 Console,sans-serif;cursor:pointer;color:#171b12;background:#b4af8c;border:2px solid #94875f;border-radius:3px;padding:11px 18px;min-height:42px;transition:filter .15s,transform .12s}
+button:hover{filter:brightness(1.12)}
+button:active{transform:translateY(2px)}
+button:disabled{cursor:default;filter:brightness(.58) saturate(.45);transform:none}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e6d892;outline-offset:3px}
+#game{position:relative;width:min(2400px,100%,calc((100svh - 56px)*2.65));min-width:0;padding:9px 48px;background:#181c13 url('assets/console/texture.webp') center/360px;border:10px solid transparent;border-image:url('assets/console/panel.webp') 30 /12px stretch;border-radius:5px}
+.grab-handle{position:absolute;top:4%;bottom:4%;width:34px;background:url('assets/console/handle.webp') center/100% 100% no-repeat;pointer-events:none}
+.handle-left{left:1px}.handle-right{right:1px;transform:scaleX(-1)}
+.arcade-layout{display:grid;grid-template-columns:minmax(170px,.23fr) minmax(0,1fr) minmax(170px,.23fr);gap:7px;align-items:stretch}
+.panel{position:relative;background:#171b14 url('assets/console/texture.webp') center/340px;border:14px solid transparent;border-image:url('assets/console/panel.webp') 36 /14px stretch;padding:8px 9px;min-width:0;min-height:0;contain:size;container-type:size;overflow:auto;scrollbar-width:thin;scrollbar-color:#786b4a #171b14}
+.panel h2{font-weight:600;font-size:25px;line-height:1.1;margin:2px 0 17px}
+.info-panel{display:flex;flex-direction:column}
+.node-guide{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.node-guide li{display:flex;align-items:center;gap:9px}
+.node-guide p,.wire-guide p{font-size:16px;line-height:1.25;color:var(--muted);margin:0}
+.node-guide b,.wire-guide b{display:block;color:var(--ink);font-size:19px;font-weight:600;margin-bottom:3px}
+.legend-node{display:block;flex:none;width:52px;height:52px;background:center/100% 100% no-repeat}
+.legend-node.channel{background-image:url('assets/console/power.webp')}
+.legend-node.insulator{background-image:url('assets/console/reel.webp')}
+.legend-node.obstacle{background-image:url('assets/console/blade.webp')}
+.wire-guide{padding-top:17px;border-top:1px solid #c0ad747d;margin-top:auto}
+.wire-guide h2{margin:0 0 14px}
+.wire-guide>div{display:flex;align-items:center;gap:10px;margin-top:14px}
+.wire-sample{display:block;width:47px;flex:none;height:16px;background:center/100% 100% no-repeat}
+.wire-sample.bare{background-image:url('assets/console/bare.webp')}
+.wire-sample.sleeved{background-image:url('assets/console/sleeved.webp')}
+.wire-sample.fault{background-image:url('assets/console/fault.webp')}
+.board-column{min-width:0}
+.board{position:relative;aspect-ratio:16/9;background:#245c62 url('assets/submarine-hull.webp') center/100% 100%}
+#content{position:absolute;inset:0}
+#content canvas{display:block;width:100%;height:100%;touch-action:none}
+.welcome{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px;color:#eee4bd}
+.welcome h1{font:600 36px/1.1 Console,sans-serif;margin:0 0 12px;text-wrap:balance}
+.welcome p{max-width:31em;font-size:20px;color:#e3dfc9;margin:0 0 24px}
+.start-guide{display:flex;align-items:center;justify-content:center;gap:15px;margin:0 0 26px}
+.start-guide>span{font-size:16px;color:#dedbc3;min-width:72px}
+.start-guide b{display:block;border:1px solid #a89b66;background:#23392d;padding:5px 10px;margin-bottom:5px;font:400 14px Instrument,monospace;color:#e9dcb2}
+.start-guide i{height:2px;width:22px;background:#b59962;margin-top:-18px}
+#menuActions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+#menuActions button{background:url('assets/console/key.webp') center/100% 100% no-repeat;border:0;min-height:58px;padding:14px 25px}
+.welcome small{font-size:15px;color:#ddd7b9;margin-top:17px;max-width:36em}
+#loading{font-size:17px;min-height:42px}
+.stats-panel{display:flex;flex-direction:column}
+.instrument{flex:none;height:max(124px,32cqh);background:#0c130f;border:18px solid transparent;border-image:url('assets/console/display.webp') 70 fill /18px stretch;padding:9px 1px}
+.stats{margin:0;height:100%;display:flex;flex-direction:column}
+.stats>div{flex:1;min-height:0;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:12px 0;border-bottom:1px solid #aca77d70}
+.stats>div:last-child{border:0}
+.stats dt{font-weight:600;font-size:19px;text-transform:uppercase;color:#d7d0ac}
+.stats dd{font:400 20px/1.1 Instrument,monospace;margin:0;color:#ded8b7;font-variant-numeric:tabular-nums;white-space:nowrap}
+.console-lamp{align-self:center;flex:none;width:28px;height:28px;margin:13px 0 8px;background:radial-gradient(circle at 40% 32%,#f0ffd2 0%,#7ad542 12%,#326d1e 28%,#193016 45%,#090d09 49%,#aca27e 56%,#25291a 64%,#0b0e08 73%,transparent 75%)}
+#game[data-mode=loading] .console-lamp{filter:brightness(.35)}
+.console-lamp.fault{background:radial-gradient(circle at 40% 32%,#ffe3c4 0%,#db754b 15%,#873422 30%,#351b14 46%,#090d09 49%,#aca27e 56%,#25291a 64%,#0b0e08 73%,transparent 75%)}
+.status:not(.fault-text){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.status.fault-text{font-size:14px;line-height:1.25;color:#f1bb93;margin:4px 0 8px;text-align:center}
+.desk-actions{display:grid;gap:13px;margin-top:auto;padding-top:8px}
+.primary-actions>button,#deskMenu .menu-toggle,#deskMenu button{display:grid;place-items:center;width:100%;aspect-ratio:2.03;min-height:53px;padding:12px;border:0;border-radius:0;background:url('assets/console/key.webp') center/100% 100% no-repeat;color:#181b10;text-align:center;text-transform:uppercase;font:600 26px/1 Console,sans-serif;text-shadow:0 1px #dfd8af80;cursor:pointer}
+#deskMenu{position:relative}
+#deskMenu .menu-toggle{list-style:none;transition:filter .15s}
+#deskMenu .menu-toggle:hover{filter:brightness(1.12)}
+#deskMenu .menu-toggle::-webkit-details-marker{display:none}
+
+.completion{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:8px 0;padding:8px 0;border-block:1px solid #8a8d60}
+.completion>span{font-size:15px;line-height:1.2;color:#dae4b4}
+.completion button{font-size:16px;padding:6px 9px;min-height:30px;white-space:nowrap;background:#a7ac7d;border-color:#6f7950}
+.cabinet-footer{position:absolute;bottom:-22px;right:10px;font-size:12px;line-height:1}
+.cabinet-footer a{color:#bdb99f;text-underline-offset:3px}
+@media(min-width:1800px){.panel{padding:15px 14px}.panel h2{font-size:29px;margin-bottom:24px}.node-guide{gap:22px}.legend-node{width:66px;height:66px}.node-guide b,.wire-guide b{font-size:23px}.node-guide p,.wire-guide p{font-size:19px}.wire-guide>div{margin-top:22px}.wire-sample{width:57px;height:18px}.wire-guide{padding-top:22px}.instrument{padding:14px 6px}.stats>div{padding:17px 0}.stats dt{font-size:25px}.stats dd{font-size:26px}.console-lamp{width:35px;height:35px;margin:22px 0 18px}.desk-actions{gap:17px}.primary-actions>button,#deskMenu .menu-toggle{font-size:33px}}
+@media(max-width:1150px){body{padding:10px}#game{padding:7px 34px;border-width:7px}.grab-handle{width:26px}.arcade-layout{grid-template-columns:150px minmax(0,1fr) 154px;gap:5px}.panel{border-width:11px;padding:5px}.panel h2{font-size:21px;margin-bottom:13px}.node-guide{gap:11px}.legend-node{width:40px;height:40px}.node-guide li{gap:6px}.node-guide b,.wire-guide b{font-size:16px}.node-guide p,.wire-guide p{font-size:13px}.wire-guide{padding-top:13px}.wire-guide h2{margin-bottom:10px}.wire-guide>div{margin-top:10px;gap:6px}.wire-sample{width:37px;height:13px}.instrument{border-width:13px;padding:5px 0}.stats>div{padding:9px 0}.stats dt{font-size:16px}.stats dd{font-size:17px}.desk-actions{gap:9px}.primary-actions>button,#deskMenu .menu-toggle{font-size:22px;min-height:43px;padding:9px}.console-lamp{width:22px;height:22px;margin:10px 0 6px}.completion>span{font-size:12px}.completion button{font-size:13px}}
+@media(max-width:950px){body{display:block}#game{width:100%;padding-inline:31px}.arcade-layout{grid-template-columns:1fr 1fr;gap:7px}.board-column{grid-column:1/-1;grid-row:1}.info-panel{grid-column:1;grid-row:2}.stats-panel{grid-column:2;grid-row:2}.panel{contain:none;min-height:375px}.legend-node{width:48px;height:48px}.node-guide b,.wire-guide b{font-size:19px}.node-guide p,.wire-guide p{font-size:16px}.wire-guide{margin-top:20px}.stats dd{font-size:22px}.stats dt{font-size:20px}.primary-actions>button,#deskMenu .menu-toggle{max-height:82px}.welcome h1{font-size:29px}.welcome p{font-size:17px}}
+@media(max-width:500px){body{padding:8px}#game{padding:5px 6px;border-width:6px}.grab-handle{display:none}.arcade-layout{gap:6px}.panel{border-width:10px;padding:7px;min-height:380px}.legend-node{width:35px;height:35px}.node-guide b,.wire-guide b{font-size:16px}.node-guide p,.wire-guide p{font-size:13px}.node-guide li{gap:5px}.wire-sample{width:29px;height:11px}.wire-guide>div{gap:7px}.instrument{border-width:11px;padding:5px 0}.stats>div{padding:9px 0}.stats dd{font-size:17px}.stats dt{font-size:15px}.desk-actions{gap:7px}.primary-actions>button,#deskMenu .menu-toggle{font-size:23px;min-height:45px}.completion{flex-wrap:wrap;gap:6px;padding:7px 0;margin-top:7px}.welcome{padding:12px}.welcome h1{font-size:23px;margin-bottom:7px}.welcome p{font-size:13px;line-height:1.25;margin-bottom:10px}.start-guide{gap:8px;margin-bottom:10px}.start-guide>span{min-width:50px;font-size:12px}.start-guide b{font-size:11px;padding:3px 7px}.start-guide i{width:10px}.welcome button,#menuActions button{padding:9px 14px;min-height:38px;font-size:15px}.welcome small{font-size:12px;margin-top:8px}.cabinet-footer{font-size:11px}.panel h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* Fit the real controls inside the board-height console at every desktop size. */
+.instrument{padding:5px 1px}.stats>div{padding:0}.desk-actions{flex:none;gap:11px}.primary-actions>button,#deskMenu .menu-toggle{height:clamp(40px,14cqh,112px);min-height:40px;aspect-ratio:auto}.console-lamp{margin:13px 0 10px}.completion{flex:none;margin:4px 0;padding:4px 0}.completion button{min-height:28px}
+@media(min-width:1800px){.instrument{padding:10px 4px}.stats>div{padding:0}.console-lamp{margin:17px 0 13px}.desk-actions{gap:14px}}
+@media(max-width:1150px){.instrument{height:124px;padding:3px 0}.stats>div{padding:0}.console-lamp{margin:9px 0 6px}.desk-actions{gap:7px;padding-top:4px}}
+@media(max-width:950px){.panel{container-type:normal}.instrument{height:150px}.primary-actions>button,#deskMenu .menu-toggle{height:58px}}
+@media(max-width:500px){.instrument{height:135px}.primary-actions>button,#deskMenu .menu-toggle{height:47px}.console-lamp{margin-block:10px}}
+
+/* Scale the legend from the cabinet's actual height, with no hidden instructions. */
+#game,.panel{background-repeat:no-repeat;background-size:cover}
+.info-panel{padding-inline:6px}
+.info-panel h2{font-size:clamp(19px,4cqh,29px);margin-bottom:2cqh}
+.node-guide{gap:2cqh}
+.legend-node{width:clamp(32px,10cqh,66px);height:clamp(32px,10cqh,66px)}
+.node-guide b,.wire-guide b{font-size:clamp(15px,3.8cqh,23px);margin-bottom:2px}
+.node-guide p,.wire-guide p{font-size:clamp(12px,3cqh,19px);line-height:1.2}
+.wire-guide{padding-top:3cqh}
+.wire-guide>div{margin-top:2cqh}
+.wire-guide h2{margin-bottom:1cqh}
+.wire-sample{width:clamp(31px,9cqh,57px)}
+@media(max-width:1150px) and (min-width:951px){.info-panel{padding-inline:3px}.info-panel h2{font-size:19px;margin-bottom:5px}.node-guide{gap:4px}.node-guide b,.wire-guide b{font-size:14px}.node-guide p,.wire-guide p{font-size:11.5px;line-height:1.1}.node-guide li,.wire-guide>div{gap:5px}.wire-guide{padding-top:8px}.wire-guide>div{margin-top:6px}.wire-guide h2{margin-bottom:3px}.legend-node{width:30px;height:30px}.wire-sample{width:29px}}
+@media(max-width:950px){.info-panel h2{font-size:22px;margin-bottom:13px}.node-guide{gap:12px}.legend-node{width:44px;height:44px}.node-guide b,.wire-guide b{font-size:18px}.node-guide p,.wire-guide p{font-size:14px}.wire-guide{padding-top:14px;margin-top:20px}.wire-guide>div{margin-top:12px}.wire-guide h2{margin-bottom:10px}.wire-sample{width:40px}}
+@media(max-width:500px){.legend-node{width:34px;height:34px}.node-guide b,.wire-guide b{font-size:16px}.node-guide p,.wire-guide p{font-size:13px}.wire-sample{width:30px}}
+.menu-options{display:none;position:static;width:100%;gap:7px;margin-top:7px}
+#deskMenu[data-open=true] .menu-options{display:grid}
+#deskMenu[data-open=true] .menu-options button{position:static;height:clamp(36px,10cqh,78px);min-height:36px;aspect-ratio:auto;font-size:20px;box-shadow:none}
+/* Keep settings in their own view inside the original board-height cabinet. */
+.primary-actions{display:grid;gap:inherit}
+.desk-actions:has(#deskMenu[data-open=true]) .primary-actions{display:none}
+#deskMenu[data-open=true] .menu-toggle{height:clamp(36px,10cqh,78px);min-height:36px}
+#deskMenu[data-open=true] .menu-options button,#deskMenu[data-open=true] .menu-toggle{font-size:clamp(17px,3.7cqh,25px)}
+@media(max-width:950px){
+ #deskMenu[data-open=true] .menu-toggle,#deskMenu[data-open=true] .menu-options button{height:45px;min-height:40px;font-size:20px}
+}
+
+/* Faults and completion share a permanent message bay above fixed controls. */
+.stats-panel{display:grid;grid-template-rows:minmax(84px,28%) minmax(18px,6%) minmax(48px,13%) minmax(0,1fr);gap:6px;overflow:clip}
+.stats-panel .instrument{height:100%;min-height:0}
+.stats-panel .stats>div{gap:4px}
+.stats-panel .stats dt{font-size:clamp(14px,12cqw,23px)}
+.stats-panel .stats dd{font-size:clamp(15px,12.5cqw,24px)}
+.stats-panel .console-lamp{margin:0;width:clamp(18px,5cqh,28px);height:clamp(18px,5cqh,28px);align-self:center;justify-self:center}
+.feedback-slot{position:relative;min-width:0;min-height:0}
+.feedback-slot .status.fault-text{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:0 2px;font-size:clamp(12px,3.3cqh,15px);line-height:1.2;text-align:center}
+.feedback-slot .completion{position:absolute;inset:0;flex-wrap:wrap;align-content:center;justify-content:center;gap:3px 5px;margin:0;padding:2px 0;border:0}
+.feedback-slot .completion>span{font-size:clamp(12px,3.3cqh,15px);line-height:1.1}
+.feedback-slot .completion button{min-height:26px;padding:4px 7px;font-size:clamp(13px,3.6cqh,16px)}
+.stats-panel .desk-actions{height:100%;max-height:352px;min-height:0;align-self:end;margin:0;padding:0;grid-template-rows:repeat(3,minmax(0,1fr));gap:8px}
+.stats-panel .primary-actions{display:contents}
+.stats-panel .primary-actions>button,.stats-panel #deskMenu .menu-toggle{height:100%;min-height:0;max-height:none;padding:4px;aspect-ratio:auto;font-size:clamp(17px,5cqh,30px)}
+.stats-panel #deskMenu{height:100%;min-height:0}
+.stats-panel .desk-actions:has(#deskMenu[data-open=true]){grid-template-rows:minmax(0,1fr)}
+.stats-panel #deskMenu[data-open=true]{display:grid;grid-template-rows:repeat(4,minmax(0,1fr));gap:7px}
+.stats-panel #deskMenu[data-open=true] .menu-options{display:contents}
+.stats-panel #deskMenu[data-open=true] .menu-toggle,.stats-panel #deskMenu[data-open=true] button{height:100%;min-height:0;padding:4px;font-size:clamp(14px,3.7cqh,25px)}
+@media(max-width:950px){.panel{height:420px;min-height:420px;contain:size;container-type:size}}
+.dev-stats-link{position:fixed;left:12px;bottom:10px;z-index:30;padding:6px 10px;border:1px solid #999;border-radius:3px;background:#eee;color:#171717;font:14px/1.2 Arial,sans-serif;text-decoration:none}
+
+
+
+.cabinet-footer{left:12px;right:10px;bottom:-31px;height:25px;display:flex;align-items:center;justify-content:space-between;gap:12px}.graphics-setting{display:flex;align-items:center;gap:6px;font-size:13px}.graphics-setting select{font:400 13px Console,sans-serif;color:#ded8b7;background:#17291f;border:1px solid #8e835b;border-radius:2px;padding:2px 5px}.graphics-setting select:focus-visible{outline:2px solid #e6d892;outline-offset:2px}
+
+/* The collection header owns shared settings; keep the console's two game actions. */
+.embedded-wire #deskMenu,.embedded-wire .graphics-setting{display:none}
+.embedded-wire .stats-panel .desk-actions{grid-template-rows:repeat(2,minmax(0,1fr));height:calc(66.6667% - 2.6667px);max-height:232px}
+.embedded-wire .cabinet-footer{justify-content:flex-end}
+
+.embedded-wire #deskMenu{display:block}.embedded-wire #menuOptions .graphics-setting{display:flex;align-items:center;justify-content:center;gap:8px;color:inherit;font-size:15px}.embedded-wire #fullscreenBtn,.embedded-wire #saveExitBtn,.dev-stats-link{display:none!important}.stats-panel #deskMenu[data-open=true]{grid-template-rows:repeat(3,minmax(0,1fr))}

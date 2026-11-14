@@ -1,0 +1,34 @@
+# Dependencies and generated website output
+node_modules/
+**/node_modules/
+/dist/
+**/dist/
+.cache/
+.npm-cache/
+# Godot editor/import caches (the tested Build/ export is intentionally tracked)
+**/.import/
+**/.godot/
+# Local experiments, backups and test captures
+_backups/
+**/backups/
+**/audio-sources/
+**/audio-compression/
+**/music_data/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.bak
+*.aup
+*.aup3
+.DS_Store
+Thumbs.db
+# Local environment / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local design-tool metadata
+.impeccable/

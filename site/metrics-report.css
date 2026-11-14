@@ -1,0 +1,59 @@
+:root{color-scheme:dark;--bg:#101512;--text:#f1f1e7;--muted:#a1aaa2;--line:#344138;--accent:#d5ee80;font-family:Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}a{color:inherit;text-underline-offset:4px}button{font:inherit;cursor:pointer}button,a,summary{touch-action:manipulation}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.report-shell{max-width:1280px;margin:auto;padding:0 5%}.report-header{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:100px;border-bottom:1px solid var(--line)}.brand{font-weight:600;text-decoration:none}.report-actions{display:flex;gap:10px}.report-actions button{padding:10px 14px;border:1px solid #626c62;background:none;color:var(--text)}.report-intro{padding:66px 0 40px;max-width:750px}.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(46px,6vw,78px);letter-spacing:-2px;line-height:1.03;margin:20px 0 24px}.lead{font-size:20px;color:var(--muted);max-width:600px}#report-status{font-size:13px;color:var(--muted)}#game-nav{position:sticky;top:0;z-index:2;display:flex;gap:7px;flex-wrap:wrap;background:var(--bg);padding:14px 0;border-block:1px solid var(--line)}#game-nav a{padding:7px 10px;border:1px solid var(--line);font-size:13px;text-decoration:none}#game-nav a:hover{border-color:var(--accent)}.report-overview{padding:26px 0;color:var(--muted);font-size:14px}.game-report{padding:50px 0;border-top:1px solid #626c62;scroll-margin-top:105px}.game-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}.game-heading h2{font-size:32px;letter-spacing:-.8px;margin:6px 0 12px}.game-heading .genre{color:var(--muted);font-size:13px}.weighted-score{text-align:right;white-space:nowrap}.weighted-score strong{font-size:42px;line-height:1;color:var(--accent);font-weight:500}.weighted-score span{display:block;color:var(--muted);font-size:12px;margin-top:8px}.weighted-score .unmeasured{font-size:21px}.game-note,.notice,.empty{font-size:14px;color:var(--muted);max-width:850px}.notice{padding:12px 16px;border-left:2px solid var(--accent);background:#d5ee8008}.score-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin:24px 0}.score-strip div{padding:15px 8px 15px 0}.score-strip dt,.metric-grid dt{font-size:12px;color:var(--muted)}.score-strip dd{margin:3px 0 0;font-size:23px;font-variant-numeric:tabular-nums}.attempt{margin-top:22px;border:1px solid var(--line)}.attempt>summary{padding:18px;cursor:pointer;line-height:1.7}.attempt>summary strong{font-weight:600}.attempt>summary .attempt-meta{display:block;margin-left:18px;font-size:12px;color:var(--muted)}.attempt-body{padding:0 20px 24px;border-top:1px solid var(--line)}h3{font-size:18px;margin:28px 0 12px}h4{font-size:14px;margin:18px 0 10px}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;margin:0}.metric-grid>div{padding:12px 0;border-bottom:1px solid var(--line);min-width:0}.metric-grid dd{margin:5px 0 0;overflow-wrap:anywhere;font-size:18px;font-variant-numeric:tabular-nums}.table-scroll{overflow:auto;max-width:100%;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}th,td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;min-width:85px}th{font-weight:400;color:var(--muted);white-space:nowrap}td{max-width:300px;overflow-wrap:anywhere}td:first-child{min-width:110px}.sub-details{margin-top:20px}.sub-details>summary{cursor:pointer;color:var(--muted);font-size:13px;padding:9px 0}.field-list{margin:10px 0;padding-left:16px;border-left:1px solid var(--line);font-size:13px}.field-list>div{display:grid;grid-template-columns:minmax(130px,1fr) 2fr;gap:15px;padding:7px 0;border-bottom:1px solid #34413866}.field-list dt{color:var(--muted);overflow-wrap:anywhere}.field-list dd{margin:0;overflow-wrap:anywhere;min-width:0}.field-list details{grid-column:1/-1}.field-list summary{cursor:pointer;color:var(--text);padding:7px 0}.field-list p{color:var(--muted)}.record-status{font-size:13px;color:var(--muted);margin-top:18px}footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;max-width:850px}.skip-link{position:absolute;left:10px;top:-100px;z-index:10;background:var(--accent);color:var(--bg);padding:10px}.skip-link:focus{top:10px}
+@media(max-width:700px){.report-shell{padding:0 6%}.report-header{min-height:86px;align-items:flex-start;flex-direction:column;padding:20px 0;gap:16px}.report-actions button{font-size:12px;padding:8px 12px}.report-intro{padding-top:38px}.lead{font-size:18px}#game-nav{gap:6px}#game-nav a{font-size:11px;padding:6px 8px}.game-report{padding:34px 0;scroll-margin-top:125px}.game-heading h2{font-size:26px}.weighted-score strong{font-size:32px}.weighted-score .unmeasured{font-size:16px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.metric-grid dd{font-size:16px}.score-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.score-strip dd{font-size:21px}.attempt-body{padding:0 14px 20px}.attempt>summary{padding:14px}.field-list{padding-left:10px}.field-list>div{grid-template-columns:1fr}.game-heading{gap:12px}}
+@media print{:root{color-scheme:light;--bg:#fff;--text:#111;--muted:#555;--line:#ccc;--accent:#36541c}body{font-size:11px}.report-shell{padding:0;max-width:none}.report-actions,#game-nav,.skip-link{display:none}.report-intro{padding:20px 0}h1{font-size:36px}.game-report{break-before:page;padding:20px 0}.attempt{break-inside:avoid}.table-scroll{overflow:visible}.report-header{min-height:50px}footer{padding:16px 0}}
+
+/* Readable terminal evidence report. Screen-only: preserve the existing print layout. */
+@media screen{
+ :root{color-scheme:dark;--bg:#030704;--text:#c4dfbc;--muted:#a3bb9b;--line:#334b35;--accent:#c1f3b9;font-family:Consolas,'Cascadia Mono','Courier New',monospace}
+ body{font-size:14px;line-height:1.65}
+ .report-shell{max-width:1280px;padding:0 36px}
+ .report-header{min-height:78px;gap:20px;background:var(--bg)}
+ .brand{font-size:13px;font-weight:400;color:var(--accent)}
+ .report-actions{flex-wrap:wrap}
+ .report-actions button{border-color:#587950;color:var(--text);font-size:12px;padding:9px 13px;border-radius:0;background:#0b160d}
+ .report-actions button:hover{background:#192c1b;border-color:var(--accent)}
+ .report-actions button:disabled{opacity:.5;cursor:default}
+ .report-intro{padding:32px 0 22px;max-width:850px}
+ .eyebrow{font-size:11px;letter-spacing:.06em;margin:0 0 12px;color:var(--muted)}
+ h1{font-size:clamp(25px,3.5vw,40px);line-height:1.2;letter-spacing:.025em;font-weight:600;margin:0 0 16px;color:var(--accent)}
+ .lead{font-size:15px;max-width:760px;line-height:1.65;color:var(--text)}
+ #report-status{font-size:12px;color:var(--muted);margin:16px 0 0}
+ #game-nav{gap:0 18px;padding:13px 0;box-shadow:0 6px 12px #030704}
+ #game-nav a{border:0;padding:6px 0;font-size:12px;color:var(--text)}
+ #game-nav a:hover{color:var(--accent);text-decoration:underline}
+ .report-overview{padding:15px 0;font-size:13px;line-height:1.7}
+ .game-report{padding:34px 0 40px;border-color:#587950}
+ .game-heading h2{font-size:clamp(22px,2.4vw,29px);line-height:1.3;letter-spacing:0;font-weight:500;color:var(--accent)}
+ .game-heading .genre{font-size:12px}
+ .weighted-score strong{font-size:34px;font-weight:500;letter-spacing:0}
+ .weighted-score span{font-size:12px}
+ .game-note,.notice,.empty{font-size:13px;line-height:1.75}
+ .notice{background:#112013;border-color:#8eaf82;padding:12px 16px}
+ .score-strip{margin:22px 0 16px}
+ .score-strip dt,.metric-grid dt{font-size:12px;line-height:1.55}
+ .score-strip dd{font-size:23px;color:var(--text)}
+ .attempt{background:#071009;border-color:var(--line);margin-top:18px}
+ .attempt>summary{padding:16px 20px;font-size:14px;color:var(--accent)}
+ .attempt>summary:hover{background:#102014}
+ .attempt>summary .attempt-meta{font-size:12px;color:var(--muted)}
+ .attempt-body{padding:0 24px 25px;background:#030704}
+ h3{font-size:17px;line-height:1.5;font-weight:500;color:var(--accent);margin-top:28px}
+ h4{font-size:14px;color:var(--text)}
+ .metric-grid{gap:0 28px}
+ .metric-grid>div{padding:14px 0}
+ .metric-grid dd{font-size:17px;color:var(--text);line-height:1.6}
+ .table-scroll{margin:14px 0 22px}
+ table{font-size:13px;line-height:1.65}
+ th{background:#0d1b10;color:#b7d5ae;font-weight:500;padding:11px 14px 11px 10px}
+ td{padding:12px 14px 12px 10px;color:var(--text);font-variant-numeric:tabular-nums}
+ tbody tr:nth-child(even){background:#0a140c}
+ tbody tr:hover{background:#15251a}
+ .sub-details>summary,.field-list{font-size:12px;line-height:1.7}
+ .sub-details>summary{color:#b7d5ae}
+ .field-list>div{border-color:#293d2c;padding:9px 0}
+ .record-status{font-size:12px}
+ footer{font-size:12px;line-height:1.75;max-width:100%;padding:28px 0 45px}
+ ::selection{background:#b6e8a9;color:#071009}
+ .table-scroll{scrollbar-color:#496648 #071009}
+}
+@media screen and (max-width:700px){.report-shell{padding:0 20px}.report-header{padding:18px 0;gap:14px}.report-intro{padding-top:25px}.lead{font-size:14px}#game-nav{gap:0 14px}#game-nav a{font-size:12px}.attempt-body{padding:0 14px 20px}.attempt>summary{padding:14px}.weighted-score strong{font-size:29px}.weighted-score .unmeasured{font-size:15px}.metric-grid{gap:0 18px}.metric-grid dd{font-size:16px}.game-report{scroll-margin-top:155px}}

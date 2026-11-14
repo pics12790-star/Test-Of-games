@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Tower developer stats</title>
+<h1>Tower developer stats</h1>
+<p>Local data. Performance and engagement observations are separate. Replays and retries are choices, not a validated enjoyment or personality score. Automatic combat is not engagement evidence.</p>
+<p><label>Campaign <select id="campaign"></select></label> <button id="export">Export all JSON</button></p>
+<p id="status" role="status"></p><p id="summary"></p><p id="engagement"></p>
+<table border="1"><thead><tr><th>Round</th><th>Waves cleared</th><th>Active seconds</th><th>Lives lost</th><th>Retries</th><th>Kills</th><th>Upgrades bought</th><th>Denied purchases</th></tr></thead><tbody id="rounds"></tbody></table>
+<h2>Strategy analysis</h2><p id="strategy"></p><table border="1"><thead><tr><th>Upgrade group</th><th>Coins spent</th><th>Purchases</th><th>Final levels</th></tr></thead><tbody id="upgrade-groups"></tbody></table><p id="combat"></p><p id="comparison"></p><h2>All-game retries and best results</h2><div id="suite"></div><h2>Campaign details, upgrade decisions and boss attempts</h2><pre id="details"></pre>
+<details><summary>Definitions and limits</summary><p>Score out of 1,000: 600 for distinct ordinary wave clears across six rounds, 250 for best boss damage fraction across attempts, and 50 per remaining life on victory. Retries never duplicate wave or boss points. Kills and purchases are diagnostics, including repeated attempts. Raw kill score is retained separately. Active time requires visible, focused play and excludes pauses, menus, background tabs and this popup's inspection. Missing older data stays unmeasured; existing games restart on reload, so a new campaign record is created. Compare the same difficulty and balance version. Previous campaign links, replay choices, retry events and purchase timelines are observations only. Older balance versions are retained but are not ranked against the new boss. Damage is capped to remaining enemy health, overkill is separate, and last-hit kills do not establish causal upgrade effectiveness. Retries after defeat are an engagement count and never inflate performance points. The most recent 100 measured campaigns are retained locally. Storage can be blocked or full; export to preserve a copy.</p></details>
+<script type="module">
+import {upgradeAnalysis,campaignComparison} from './tower-analysis.mjs';
+const qa=new URLSearchParams(location.search).get('qa')==='1', key='tower:metrics:v1'+(qa?':qa':'');
+const $=id=>document.getElementById(id);let selected=null,data={sessions:[]};
+function refresh(){
+ try{if(document.hasFocus()&&!document.hidden)localStorage.setItem(key+':dev-open',String(Date.now()));data=JSON.parse(localStorage.getItem(key))||{sessions:[]}}catch{$('status').textContent='Local storage unavailable.';return}
+ renderSuite();
+ const sessions=data.sessions||[],latest=sessions.at(-1);if(!sessions.length){$('status').textContent='No measured Tower campaigns yet.';return}
+ const options=sessions.map(row=>row.id).join('|');if($('campaign').dataset.ids!==options){$('campaign').replaceChildren(...sessions.map(row=>{const option=document.createElement('option');option.value=row.id;option.textContent=new Date(row.startedAt).toLocaleString()+' · '+row.reason+' · '+(row.outcome||'in progress');return option}));$('campaign').dataset.ids=options}
+ const row=sessions.find(row=>row.id===selected)||latest;$('campaign').value=row.id;
+ $('status').textContent=row.captureState+' · '+row.difficulty+' · '+row.version;
+ $('summary').textContent=`Score ${row.score.total}/1000 (waves ${row.score.waves}, boss ${row.score.boss}, survival ${row.score.survival}) · ${row.outcome||'In progress'} · Active ${(row.activeMs/1000).toFixed(1)}s · Lives ${row.livesRemaining} · Boss best ${(row.bestBossDamage*100).toFixed(1)}%`;
+ const group=sessions.filter(item=>item.groupId===row.groupId),replays=group.filter(item=>item.reason.startsWith('replay-after-'));
+ $('engagement').textContent=`Observed campaigns: ${group.length}. Deliberate replays: ${replays.length} (${replays.filter(item=>item.reason==='replay-after-win').length} after win, ${replays.filter(item=>item.reason==='replay-after-loss').length} after loss). Retries in this campaign: ${row.retries}. Automatic attacks and kills provide no engagement evidence.`;
+ $('rounds').replaceChildren(...row.rounds.map(round=>{const tr=document.createElement('tr');for(const value of [round.round,round.clearedWaves.length+'/'+round.totalWaves,(round.activeMs/1000).toFixed(1),round.livesLost,round.retries,JSON.stringify(round.killsByFamily),round.purchases.length,round.deniedPurchases]){const td=document.createElement('td');td.textContent=value;tr.append(td)}return tr}));
+ const analysis=upgradeAnalysis(row),comparison=campaignComparison(row,sessions);
+ $('strategy').textContent=analysis.label+' · Core spending '+analysis.coreSpendPercent+'%. Opening: '+analysis.opening.join(' → ')+'. '+analysis.interpretation;
+ $('upgrade-groups').replaceChildren(...Object.entries(analysis.groups).map(([name,group])=>{const tr=document.createElement('tr');for(const value of [name==='core'?'Core: Power / Fire rate / Shot speed / Reach':'Superpowers: Blast / Chain / Frost',group.spent,group.purchases,JSON.stringify(group.levels)]){const td=document.createElement('td');td.textContent=value;tr.append(td)}return tr}));
+ $('combat').textContent=row.combat?'Measured damage: '+JSON.stringify(row.combat.effectiveDamage)+' · Last-hit kills: '+JSON.stringify(row.combat.killsBySource)+' · Shots fired: '+row.combat.shotsFired+' · Frost enemy-seconds: '+row.combat.frostEnemySeconds.toFixed(1):'Damage-source and Frost-duration measurements were not recorded in this older campaign.';
+ $('comparison').textContent='Comparison: '+JSON.stringify(comparison)+' · Retries after a breach: '+(row.retryAfterDefeatCount??row.retries??0);
+ $('details').textContent=JSON.stringify({...row,analysis,comparison},null,2);
+}
+$('campaign').onchange=()=>{selected=$('campaign').value;refresh()};
+$('export').onclick=()=>{const enriched={...data,sessions:(data.sessions||[]).map(row=>({...row,analysis:upgradeAnalysis(row),comparison:campaignComparison(row,data.sessions)}))};const blob=new Blob([JSON.stringify(enriched,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='tower-metrics.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+function renderSuite(){
+ try{data.collectionRun=JSON.parse(localStorage.getItem('gamer-profile:five-game-run:v1'+(qa?':qa':''))||'null')}catch{data.collectionRun=null}
+ const run=data.collectionRun;if(!run){$('suite').textContent='No collection run on this origin. Standalone round retries and replays are above.';return}
+ const table=document.createElement('table');table.setAttribute('border','1');
+ const header=document.createElement('tr');for(const label of ['Game','First result','Best result','Completed attempts','Retry after defeat','Best attempt']){const th=document.createElement('th');th.textContent=label;header.append(th)}table.append(header);
+ for(const result of run.results||[]){const tr=document.createElement('tr'),replays=(run.replays||[]).filter(row=>row.gameId===result.gameId);for(const value of [result.gameId,result.firstOutcome||result.outcome,result.outcome,result.attempts?.length||1,replays.filter(row=>row.retryAfterDefeat).length+(result.attempts||[]).reduce((sum,row)=>sum+(row.performance?.retriesAfterDefeat||0),0),result.bestAttemptNumber||1]){const td=document.createElement('td');td.textContent=value;tr.append(td)}table.append(tr)}
+ const details=document.createElement('details'),summary=document.createElement('summary'),pre=document.createElement('pre');summary.textContent='All attempts and comparisons';pre.textContent=JSON.stringify(run,null,2);details.append(summary,pre);$('suite').replaceChildren(table,details);
+}
+refresh();setInterval(refresh,1000);addEventListener('storage',refresh);
+</script></html>
+

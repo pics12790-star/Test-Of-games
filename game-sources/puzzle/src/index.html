@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d20">
+<link rel="icon" href="data:,">
+<title>Submarine Control Room</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<main id="game" data-mode="loading" aria-label="Submarine wire arcade">
+<div class="grab-handle handle-left" aria-hidden="true"></div><div class="grab-handle handle-right" aria-hidden="true"></div>
+<div class="arcade-layout">
+<aside class="info-panel panel" aria-label="Node and wire guide">
+<h2>Nodes</h2>
+<ul class="node-guide">
+<li><span class="legend-node channel"></span><p><b>Power</b>Wrap every node.</p></li>
+<li><span class="legend-node insulator"></span><p><b>INS reel</b>Switch the sleeve.</p></li>
+<li><span class="legend-node obstacle"></span><p><b>Blade</b>Keep clear of the rim.</p></li>
+</ul>
+<div class="wire-guide"><h2>Wire</h2>
+<div><i class="wire-sample bare"></i><p><b>Bare</b>No crossings.</p></div>
+<div><i class="wire-sample sleeved"></i><p><b>Sleeved</b>Cross other cables.</p></div>
+<div><i class="wire-sample fault"></i><p><b>Fault</b>Clear the obstruction.</p></div>
+</div>
+</aside>
+<div class="board-column">
+<div class="board">
+<div id="content" aria-label="Cable routing puzzle"></div>
+<section id="menu" class="welcome" aria-labelledby="title">
+<h1 id="title">Restore the power.</h1>
+<p id="description">Drag the plug from OUT, wrap every power node, then connect to IN.</p>
+<div id="startGuide" class="start-guide" aria-label="How to play"><span><b>OUT</b>Start cord</span><i aria-hidden="true"></i><span><b>DRAG</b>Wrap nodes</span><i aria-hidden="true"></i><span><b>IN</b>End socket</span></div>
+<div id="loading" role="status">Checking submarine systems…</div>
+<div id="menuActions" hidden><button id="continueBtn" class="primary" type="button" hidden>Resume circuit</button><button id="startBtn" type="button">Start new session</button></div>
+<small id="saveNote">Saved on this device.</small>
+</section>
+</div>
+</div>
+<aside class="stats-panel panel" aria-label="Session stats and controls">
+<div class="instrument"><dl class="stats"><div class="level-stat"><dt>Level</dt><dd id="levelInfo">1 / 9</dd></div><div><dt>Nodes</dt><dd id="nodeInfo">0 / 0</dd></div><div><dt>Time</dt><dd><time id="elapsedTime">00:00</time></dd></div></dl></div>
+<span id="powerLamp" class="console-lamp" aria-label="Console ready"></span>
+<div class="feedback-slot">
+<p id="statusText" class="status" role="status"></p>
+<section id="levelDone" class="completion" aria-live="polite" hidden><span id="nextMsg">Connected</span><button id="nextBtn" type="button">Next · 3s</button></section>
+</div>
+<div class="desk-actions"><div id="primaryActions" class="primary-actions"><button id="resetBtn" type="button" disabled>Reset</button><button id="skipBtn" type="button" aria-label="Skip level" disabled>Skip</button></div>
+<div id="deskMenu" data-open="false"><button id="menuToggleBtn" class="menu-toggle" type="button" aria-expanded="false" aria-controls="menuOptions"><span id="menuLabel">Menu</span></button><div id="menuOptions" class="menu-options" hidden><button id="soundToggleBtn" type="button" aria-pressed="true">Sound: On</button><button id="fullscreenBtn" type="button">Fullscreen</button><button id="saveExitBtn" type="button" disabled>Save &amp; exit</button></div></div></div>
+</aside>
+</div>
+<footer class="cabinet-footer"><label class="graphics-setting">Graphics <select id="graphicsQuality" aria-label="Graphics quality"><option value="high">High</option><option value="low">Low</option></select></label><a href="https://github.com/jmankopf/js13k-rewire" target="_blank" rel="noopener noreferrer">Re-Wire · Jan Mankopf</a></footer>
+</main>
+<a id="devStatsLink" class="dev-stats-link" href="../../dev/wire-stats.html" target="_blank" rel="noopener">Dev stats</a>
+<script src="app.js"></script>
+</body>
+</html>

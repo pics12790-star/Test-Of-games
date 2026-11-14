@@ -1,0 +1,32 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {resolve,join} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const require=createRequire(import.meta.url);
+const ts=require('typescript');
+const root=process.env.KITCHEN_METRICS_SOURCE||resolve('game-sources/kitchen/src/game');
+const output=resolve('.cache/kitchen-metrics-test');await mkdir(output,{recursive:true});
+for(const name of ['Items','Orders','KitchenMetrics']){
+ const source=await readFile(join(root,name+'.ts'),'utf8');
+ const js=ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText.replaceAll("from './Items'","from './Items.mjs'");
+ await writeFile(join(output,name+'.mjs'),js);
+}
+const {KitchenMetrics,kitchenScore}=await import(pathToFileURL(join(output,'KitchenMetrics.mjs')));
+const {OrderBook}=await import(pathToFileURL(join(output,'Orders.mjs')));
+const schedule=[{at:0,recipe:'salad'},{at:1.3,recipe:'lonelyBurger'}];
+function fixture(storageOverride){let now=0,id=0;const map=new Map();const storage=storageOverride||{getItem:k=>map.get(k)||null,setItem:(k,v)=>map.set(k,v)};const metrics=new KitchenMetrics({storage,now:()=>now,wallNow:()=>1000+now,id:()=>String(++id),search:'?qa=1&suiteRun=run&suiteAttempt=attempt'});metrics.start(schedule,7,'fixed');metrics.setPlaying(true);return {m:metrics,advance:n=>{now+=n;},map};}
+function offer(m,id=1,recipe='salad'){const data={id,recipe:{id:recipe,value:recipe==='salad'?16:18},patience:60,timeLeft:60};m.offered(data,0);return data;}
+function serve(m,order){m.served({order,coins:order.recipe.value+10,tip:10,bonus:0},0,['lettuce','tomato']);}
+test('perfect completion is bounded by 1000 and only unique offered orders earn credit',()=>{const {m}=fixture();const a=offer(m),b=offer(m,2,'lonelyBurger');serve(m,a);serve(m,a);serve(m,b);assert.equal(m.session.orders.length,2);assert.equal(m.session.counters.servedOrders,2);assert.equal(kitchenScore(m.session).total,1000);m.served({order:{...a,id:999},coins:99,tip:99,bonus:99},0,[]);assert.equal(kitchenScore(m.session).total,1000);});
+test('early exit cannot inflate completion or quality denominators; idle scores zero',()=>{const f=fixture();assert.equal(f.m.performance().score,0);serve(f.m,offer(f.m));f.m.finish('partial');assert(Math.abs(f.m.performance().score-1000*16/34)<1e-8);assert.equal(f.m.performance().kitchen.possibleValue,34);});
+test('coins, tips, streaks, movement and repeat actions cannot farm performance points',()=>{const {m}=fixture();serve(m,offer(m));const before=m.performance().score;m.increment('action:pickup',999);m.increment('distanceWorldUnits',999);m.stats({coins:999999,dishes:999,tips:999,expired:0,streak:999,bestStreak:999},{coins:0});assert.equal(m.performance().score,before);});
+test('failed serves and waste lower accuracy, depleted patience lowers timeliness',()=>{const {m}=fixture();const a=offer(m),b=offer(m,2,'lonelyBurger');a.timeLeft=30;b.timeLeft=30;serve(m,a);serve(m,b);m.served(null,1,['bun']);m.increment('wasteIncidents');const p=m.performance();assert.equal(p.components.achievement,700);assert.equal(p.components.accuracy,75);assert.equal(p.components.timeliness,75);assert.equal(p.score,850);});
+test('active thinking counts; paused, hidden, unfocused and ended time do not',()=>{const {m,advance}=fixture();advance(100);m.presence('focused',false);advance(1000);m.presence('focused',true);advance(100);m.presence('visible',false);advance(1000);m.presence('visible',true);advance(100);m.setPlaying(false);advance(1000);m.setPlaying(true);advance(100);m.finish('loss');advance(1000);assert.equal(m.performance().activeMs,400);});
+test('order expiry and serving have distinct terminal states and cannot be counted twice',()=>{const {m}=fixture();const a=offer(m);m.expired(a);m.expired(a);serve(m,a);assert.equal(m.session.counters.expiredOrders,1);assert.equal(m.performance().score,0);m.finish('loss');m.finish('win');assert.equal(m.session.outcome,'loss');});
+test('candidate first action and order preparation duration preserve missing attribution',()=>{const {m,advance}=fixture();const a=offer(m);advance(100);m.sample(.1,0,0,'crate@1,1',false);m.relevantAction(['salad']);advance(250);m.sample(.35,1,0,'serve@1,2',false);serve(m,a);assert.equal(m.session.orders[0].firstRelevantActionMs,100);assert.equal(m.session.orders[0].preparationMs,250);assert.equal(m.session.counters.distanceWorldUnits,1);assert.equal(Object.keys(m.session.stationVisits).length,2);});
+test('new campaigns preserve previous history and identity while clearing order counters',()=>{const {m,map}=fixture();serve(m,offer(m));m.finish('loss');const first=m.session.id;m.start(schedule,7,'fixed');assert.equal(m.session.previousCampaignId,first);assert.equal(m.session.collectionAttemptId,'attempt');assert.equal(m.session.orders.length,0);assert.equal(JSON.parse(map.get(m.key)).sessions.length,2);});
+test('storage failure never breaks play and automated/fixture/modified sessions are excluded',()=>{const {m}=fixture({getItem:()=>{throw Error('blocked');},setItem:()=>{throw Error('blocked');}});assert.doesNotThrow(()=>{serve(m,offer(m));m.persist();});assert.equal(m.session.storageAvailable,false);m.tuningChanged();assert.equal(m.performance().eligible,false);m.start(schedule,7,'fixed',true);assert.equal(m.performance().eligible,false);m.start(schedule,7,'fixed',false,true);assert.equal(m.performance().eligible,false);});
+test('real OrderBook events and ServeResult feed metrics without changing recipe rules',()=>{const {m}=fixture();const book=new OrderBook(schedule);const events=[];book.update(0,0,events);for(const e of events)m.offered(e.order,0);const result=book.serve({kind:'plate',parts:['lettuce','tomato']});m.served(result,0,['lettuce','tomato']);assert.equal(m.performance().kitchen.servedOrders,1);assert.equal(m.performance().kitchen.servedValue,16);assert.equal(book.stats.dishes,1);});
+test('later menu resets cannot overwrite the saved coins and streak of a finalized campaign',()=>{const {m}=fixture();m.stats({coins:50,bestStreak:2},{coins:40});m.finish('win');m.stats({coins:0,bestStreak:0},{coins:0});assert.equal(m.performance().kitchen.playerCoins,50);assert.equal(m.performance().kitchen.scoreMargin,10);assert.equal(m.performance().kitchen.bestStreak,2);});

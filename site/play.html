@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101512">
+  <meta name="description" content="Play six browser games in a row and keep your results in one place.">
+  <link rel="icon" href="data:,">
+  <title>Gamer Profile · Player</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="site-shell">
+    <header class="site-header"><a class="brand" href="#home" id="brand-home">Gamer Profile</a><p>Six games. One run.</p></header>
+    <main id="home" class="home view">
+      <div class="home-copy"><h1>Find your kind<br>of game.</h1><p class="intro">Play six games, one after another. Your results are saved as you go.</p><button id="start" class="primary">Start playing <span aria-hidden="true">→</span></button><button id="start-over" class="text-button" hidden>Start a new run</button><p class="device-note">Desktop · Keyboard &amp; mouse</p><p id="resume-note" class="resume-note" hidden></p></div>
+      <section class="lineup" aria-labelledby="lineup-heading"><h2 id="lineup-heading">Your lineup</h2><ol id="lineup"></ol></section>
+    </main>
+    <main id="between" class="between view" hidden>
+      <p id="finished-position" class="position"></p><h1 id="finished-heading" tabindex="-1"></h1><p id="recorded-result" class="recorded-result"></p><div class="next-game"><p>Up next</p><h2 id="next-name"></h2><p id="countdown" role="status" aria-live="polite"></p></div><div class="actions"><button id="next-now" class="primary">Next game <span aria-hidden="true">→</span></button><button id="replay-tower" class="text-button" hidden>Play Tower again</button><button id="between-dev" class="text-button" hidden>Dev stats</button><button id="pause-countdown" class="text-button">Pause countdown</button></div>
+    </main>
+    <main id="summary" class="summary view" hidden>
+      <div class="summary-head"><div><p class="position">6 / 6 games finished</p><h1 tabindex="-1">That’s your run.</h1><p class="intro">Six different games. Your results, all in one place.</p></div><button id="play-again" class="primary">Play again <span aria-hidden="true">→</span></button></div><section id="performance-chart" class="performance-chart" aria-labelledby="performance-title"></section><div class="table-wrap"><table><caption class="sr-only">Your results for all six games</caption><thead><tr><th scope="col">Game</th><th scope="col">Genre</th><th scope="col">Best result</th><th scope="col">First score</th><th scope="col">Latest</th><th scope="col">Best score</th><th scope="col">Weighted</th><th scope="col">Attempts</th><th scope="col">Retries after defeat</th></tr></thead><tbody id="results"></tbody></table></div><p class="summary-note">First, latest, best and weighted scores use matching difficulty and scoring versions. Unmeasured games have no score yet.</p><button id="summary-metrics" class="text-button">View detailed metrics →</button>
+    </main>
+    <footer class="site-footer"><p id="storage-note">Progress, results and attempts are saved on this device.</p><a href="./credits.html" target="_blank" rel="noopener">Game credits</a></footer>
+  </div>
+  <main id="player" hidden>
+    <header class="play-bar">
+      <a href="#home" class="brand" id="save-exit">Gamer Profile</a>
+      <div class="play-title"><span id="game-position"></span><strong id="game-name"></strong></div>
+      <div class="play-actions">
+        <button id="tower-dev" class="small-button" hidden>Dev stats</button><button id="tower-pause" class="small-button" hidden>Pause</button>
+        <button id="sound-toggle" class="small-button" aria-pressed="true" hidden>Sound: On</button>
+        <button id="fullscreen" class="small-button">Fullscreen</button>
+        <div id="wire-settings" class="wire-settings" hidden>
+          <button id="settings-toggle" class="small-button" aria-expanded="false" aria-controls="settings-panel">Settings</button>
+          <section id="settings-panel" class="settings-panel" aria-label="Circuit Link settings" hidden>
+            <div class="settings-heading"><strong>Settings</strong><button id="settings-close" aria-label="Close settings" type="button">×</button></div>
+            
+            <label for="wire-quality">Graphics <select id="wire-quality"><option value="high">High</option><option value="low">Low</option></select></label>
+          </section>
+        </div>
+        <button id="continue-game" class="small-button">Continue to next game</button><button id="exit" class="small-button">Save &amp; exit</button>
+      </div>
+    </header>
+    <div id="game-stage">
+      <div id="settings-dismiss" hidden></div>
+      <p id="header-status" class="header-status" role="status" hidden></p>
+      <div id="loading" class="loading" role="status"><span class="loader" aria-hidden="true"></span><p id="loading-label">Loading game…</p></div>
+      <div id="load-error" class="load-error" role="alert" hidden><h1>This game could not load.</h1><p>Your completed results are saved. Try loading this game again.</p><button id="retry" class="primary">Try again <span aria-hidden="true">↻</span></button><button id="error-home" class="text-button">Back to front page</button></div>
+    </div>
+  </main>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
+

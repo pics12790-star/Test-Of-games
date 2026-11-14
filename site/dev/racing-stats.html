@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Racing metrics</title><link rel="icon" href="data:,"><body>
+<h1>Kart Rush Apex metrics</h1><p>First comparable attempt: 40%. Later comparable attempts share 60%. Initial play plus three replays. Time references are provisional engineering estimates, not human skill benchmarks.</p>
+<label>Campaign <select id="campaign"></select></label> <button id="export">Export JSON</button><p id="status" role="status"></p>
+<h2>Score</h2><pre id="score"></pre><h2>Collection comparison</h2><pre id="comparison"></pre>
+<h2>Lap times and validated checkpoint segments</h2><pre id="segments"></pre><h2>Actions, control and recovery</h2><pre id="counters"></pre><h2>Position and speed samples</h2><pre id="samples"></pre><h2>Event history</h2><pre id="events"></pre>
+<script type="module">
+import {STORAGE_KEY} from '../catalog.mjs';import {scoreSummary,replayAvailability} from '../score-policy.mjs';
+const qa=new URLSearchParams(location.search).get('qa')==='1',key='racing:metrics:v1'+(qa?':qa':'');let exported;
+const show=(id,value)=>document.getElementById(id).textContent=JSON.stringify(value,null,2);
+function render(){let sessions=[],run=null;try{sessions=JSON.parse(localStorage.getItem(key)||'null')?.sessions||[];run=JSON.parse(localStorage.getItem(STORAGE_KEY+(qa?':qa':''))||'null')}catch{}
+const select=document.getElementById('campaign'),old=select.value;select.replaceChildren(...[...sessions].reverse().map(s=>{const o=document.createElement('option');o.value=s.id;o.textContent=new Date(s.startedAt).toLocaleString()+' · '+s.status+' · '+s.id;return o}));if(sessions.some(s=>s.id===old))select.value=old;const s=sessions.find(s=>s.id===select.value),analysis=scoreSummary(run,'racing');exported={version:1,sessions,collectionRun:run,analysis,replays:replayAvailability(run,'racing')};
+document.getElementById('status').textContent=s?`${s.status} · ${(s.activeMs/1000).toFixed(1)} active seconds · ${(s.progress*100).toFixed(1)}% validated progress · ${s.automated?'Automated; excluded':s.status==='interrupted'?'Interrupted; excluded':s.hasStarted?'Measured':'Not started'} · ${s.configuration}`:'No racing campaign recorded yet.';
+show('score',s?.assessment||null);show('comparison',{...analysis,replays:exported.replays});show('segments',s?{lapTimes:s.lapTimes,checkpoints:s.checkpoints}:null);show('counters',s?{counters:s.counters,awarded:s.awarded,used:s.used,itemRemaining:s.itemRemaining,recoveries:s.recoveries,roster:s.roster,rosterSeed:s.rosterSeed}:null);show('samples',s?.samples||[]);show('events',s?{truncated:s.truncated,events:s.events}:null);}
+document.getElementById('campaign').onchange=render;addEventListener('storage',render);document.getElementById('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(exported,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='racing-metrics.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)};render();setInterval(render,2000);
+</script></body></html>

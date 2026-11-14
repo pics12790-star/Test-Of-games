@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-ui="legacy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15181d">
+  <title>Pool Deathmatch — Gamer Profile</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=f88b15d4bc40">
+  <link rel="stylesheet" href="./trial.css?v=db02265c7bed">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/","./js/animated-assets.js":"./js/animated-assets.js?v=1a5631b055ba","./js/audio.js":"./js/audio.js?v=1a5631b055ba","./js/authoredvm.js":"./js/authoredvm.js?v=1a5631b055ba","./js/ballistics.js":"./js/ballistics.js?v=1a5631b055ba","./js/bloom.js":"./js/bloom.js?v=1a5631b055ba","./js/bot-tactics.js":"./js/bot-tactics.js?v=1a5631b055ba","./js/botbrain/brain.js":"./js/botbrain/brain.js?v=1a5631b055ba","./js/botbrain/features.js":"./js/botbrain/features.js?v=1a5631b055ba","./js/botbrain/recorder.js":"./js/botbrain/recorder.js?v=1a5631b055ba","./js/botbrain/sense.js":"./js/botbrain/sense.js?v=1a5631b055ba","./js/brasoes.js":"./js/brasoes.js?v=1a5631b055ba","./js/brasoes_versao.js":"./js/brasoes_versao.js?v=1a5631b055ba","./js/characters.js":"./js/characters.js?v=1a5631b055ba","./js/clan-label.js":"./js/clan-label.js?v=1a5631b055ba","./js/data/asseturl.js":"./js/data/asseturl.js?v=1a5631b055ba","./js/data/assetver.js":"./js/data/assetver.js?v=1a5631b055ba","./js/data/glove-skin-definitions.js":"./js/data/glove-skin-definitions.js?v=1a5631b055ba","./js/data/vmconfig.js":"./js/data/vmconfig.js?v=1a5631b055ba","./js/data/vmfabrica.js":"./js/data/vmfabrica.js?v=1a5631b055ba","./js/data/vmframe.js":"./js/data/vmframe.js?v=1a5631b055ba","./js/data/weapon-profiles.js":"./js/data/weapon-profiles.js?v=1a5631b055ba","./js/data/weapons.js":"./js/data/weapons.js?v=1a5631b055ba","./js/data/weaponver.js":"./js/data/weaponver.js?v=1a5631b055ba","./js/decal_ink.js":"./js/decal_ink.js?v=1a5631b055ba","./js/emote-features.js":"./js/emote-features.js?v=1a5631b055ba","./js/emotes.js":"./js/emotes.js?v=1a5631b055ba","./js/eyewear.js":"./js/eyewear.js?v=1a5631b055ba","./js/factions.js":"./js/factions.js?v=1a5631b055ba","./js/fparms.js":"./js/fparms.js?v=1a5631b055ba","./js/fps-metrics.js":"./js/fps-metrics.js?v=1a5631b055ba","./js/game.js":"./js/game.js?v=1a5631b055ba","./js/glbchars.js":"./js/glbchars.js?v=1a5631b055ba","./js/gpuparticles.js":"./js/gpuparticles.js?v=1a5631b055ba","./js/graffiti_coverage.js":"./js/graffiti_coverage.js?v=1a5631b055ba","./js/graffiti_layout.js":"./js/graffiti_layout.js?v=1a5631b055ba","./js/graffiti_pass.js":"./js/graffiti_pass.js?v=1a5631b055ba","./js/graffiti_surface.js":"./js/graffiti_surface.js?v=1a5631b055ba","./js/graphics.js":"./js/graphics.js?v=1a5631b055ba","./js/handik.js":"./js/handik.js?v=1a5631b055ba","./js/hitboxes.js":"./js/hitboxes.js?v=1a5631b055ba","./js/i18n.js":"./js/i18n.js?v=1a5631b055ba","./js/look.js":"./js/look.js?v=1a5631b055ba","./js/main.js":"./js/main.js?v=1a5631b055ba","./js/map_decals.js":"./js/map_decals.js?v=1a5631b055ba","./js/map_piscina.js":"./js/map_piscina.js?v=1a5631b055ba","./js/map_sky.js":"./js/map_sky.js?v=1a5631b055ba","./js/mapprops.js":"./js/mapprops.js?v=1a5631b055ba","./js/mapquality.js":"./js/mapquality.js?v=1a5631b055ba","./js/maps.js":"./js/maps.js?v=1a5631b055ba","./js/meleevm.js":"./js/meleevm.js?v=1a5631b055ba","./js/paleta.js":"./js/paleta.js?v=1a5631b055ba","./js/pool_bathhouse.js":"./js/pool_bathhouse.js?v=1a5631b055ba","./js/pool_retro.js":"./js/pool_retro.js?v=1a5631b055ba","./js/recoil.js":"./js/recoil.js?v=1a5631b055ba","./js/shot_surfaces.js":"./js/shot_surfaces.js?v=1a5631b055ba","./js/soundscape.js":"./js/soundscape.js?v=1a5631b055ba","./js/springs.js":"./js/springs.js?v=1a5631b055ba","./js/team-clothing.js":"./js/team-clothing.js?v=1a5631b055ba","./js/textures.js":"./js/textures.js?v=1a5631b055ba","./js/treta-features.js":"./js/treta-features.js?v=1a5631b055ba","./js/version.js":"./js/version.js?v=1a5631b055ba","./js/vmattach.js":"./js/vmattach.js?v=1a5631b055ba","./js/vmlab.js":"./js/vmlab.js?v=1a5631b055ba","./js/vmlaunch.js":"./js/vmlaunch.js?v=1a5631b055ba","./js/vmvisibility.js":"./js/vmvisibility.js?v=1a5631b055ba","./js/water.js":"./js/water.js?v=1a5631b055ba","./js/weapon-skins.js":"./js/weapon-skins.js?v=1a5631b055ba","./js/weapons.js":"./js/weapons.js?v=1a5631b055ba","./js/wradarms.js":"./js/wradarms.js?v=1a5631b055ba"}}</script>
+</head>
+<body>
+  <main id="trial-menu" class="trial-menu">
+    <section class="trial-panel" aria-labelledby="trial-title">
+      <div class="trial-brief">
+        <h1 id="trial-title">Pool<br><span>Deathmatch</span></h1>
+        <div class="trial-format" aria-label="Match format"><span><b>4 vs 4</b>Player + bots</span><span><b>3 rounds</b>60 seconds each</span></div>
+        <p class="trial-loadout">AK-47 ready. Pistol on <kbd>2</kbd>.</p>
+        <form id="trial-form">
+          <button id="trial-start" class="trial-start" type="submit">Start match <span aria-hidden="true">→</span></button>
+          <details class="trial-settings"><summary>Graphics</summary><label class="trial-field trial-graphics">Quality<select id="trial-graphics" name="graphics"><option value="auto" selected>Auto</option><option value="low">Performance</option><option value="med">Balanced</option><option value="high">High</option></select></label></details>
+        </form>
+        <p id="trial-loading" class="trial-status" role="status" aria-live="polite" hidden>Preparing arena…</p>
+        <p id="trial-error" class="trial-error" role="alert" hidden></p>
+      </div>
+      <section class="trial-instructions" aria-labelledby="controls-title">
+        <h2 id="controls-title">Controls</h2>
+        <dl class="trial-controls"><div><dt><kbd>WASD</kbd></dt><dd>Move</dd></div>
+            <div><dt><kbd>Mouse</kbd></dt><dd>Aim / left-click to fire</dd></div>
+            <div><dt><kbd>Right click</kbd></dt><dd>Aim down sights</dd></div>
+            <div><dt><kbd>R</kbd></dt><dd>Reload</dd></div>
+            <div><dt><kbd>1 / 2 / 3</kbd></dt><dd>Rifle / pistol / knife</dd></div>
+            <div><dt><kbd>Space</kbd></dt><dd>Jump</dd></div>
+            <div><dt><kbd>Shift / Ctrl</kbd></dt><dd>Quiet walk / crouch</dd></div>
+            <div><dt><kbd>Tab / Esc</kbd></dt><dd>Scoreboard / pause</dd></div></dl>
+        <div class="trial-teams"><span class="trial-allies">Blue allies</span><span class="trial-enemies">Red opponents</span></div>
+        <p class="trial-note">Click inside the game to capture your mouse. <a href="./models/animated/CREDITS.md" target="_blank" rel="noopener">Weapon credits</a></p>
+      </section>
+    </section>
+  </main>
+
+  <div id="hud" class="hidden">
+    <p id="weapon-loading" role="status" aria-live="polite" hidden></p>
+    <div id="hud-actions"><button id="hud-speech" title="Toggle voices" aria-label="Toggle voices">🔊</button><button id="hud-settings" title="Pause" aria-label="Pause game">Ⅱ</button></div>
+    <canvas id="radar" width="150" height="150" aria-label="Arena radar"></canvas>
+    <div id="radio-log"></div><div id="radio-menu" class="hidden"></div><div id="emote-wheel" class="hidden"></div>
+    <div id="crosshair" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+    <div id="hitmarker" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div id="dmg-numbers" aria-hidden="true"></div>
+    <div id="scope-overlay" aria-hidden="true"><div class="scope-circle"></div><div class="scope-line h"></div><div class="scope-line v"></div></div>
+    <div id="damage-vignette" aria-hidden="true"></div><div id="dmg-dir" aria-hidden="true"></div><div id="mk-banner"></div>
+    <div id="kill-streak" class="hidden" role="status" aria-live="polite" aria-atomic="true"><span class="ks-mark" aria-hidden="true"><i></i><i></i><i></i></span><span id="kill-streak-count">0</span><span class="ks-label">STREAK</span></div>
+    <div id="prot-badge" class="hidden">PROTECTED <span id="prot-count">2</span>s</div>
+    <div id="hud-top">
+      <div id="score-e" class="team-score ts-p"><i class="ts-crest" id="crest-e" aria-hidden="true"></i><span class="so-leitor" id="sigla-e">BLUE</span><b>0</b></div>
+      <div id="hud-mid"><div id="round-time">1:00</div><div id="rounds-row">ROUND 1 / 3</div></div>
+      <div id="score-b" class="team-score ts-b"><i class="ts-crest" id="crest-b" aria-hidden="true"></i><span class="so-leitor" id="sigla-b">RED</span><b>0</b></div>
+    </div>
+    <div id="ctf-hud" class="hidden"></div><div id="killfeed"></div>
+    <div id="hud-bottom-left"><div id="hp-row"><span id="hp-num">100</span></div><div id="hp-bar"><div id="hp-fill"></div></div><div id="kill-counter"><span id="kill-count">0</span><span class="kc-label">KILLS</span></div></div>
+    <div id="weapon-hud" class="hidden" aria-label="Equipped weapons"></div>
+    <div id="hud-bottom-right"><img id="ammo-weapon-art" src="./img/weapons/ak.webp" alt=""><div id="ammo"><span id="ammo-mag">30</span><span class="ammo-sep">/</span><span id="ammo-reserve">90</span></div><div id="ammo-bars" aria-hidden="true"></div><div id="weapon-name">AK-47</div><div id="smoke-count" hidden></div><div id="reload-note" class="hidden">RELOADING…</div></div>
+    <div id="hud-shortcuts"><span>1 / 2 / 3 WEAPONS</span><span>TAB SCOREBOARD</span><span>ESC PAUSE</span></div>
+    <div id="round-banner" class="hidden"><div id="banner-title"></div><div class="banner-rule"></div><div id="banner-sub"></div></div>
+    <div id="lock-hint" class="hidden"><div class="lh-title">CLICK TO AIM</div><div class="lh-sub">Click inside the game to capture your mouse.</div></div>
+    <div id="pickup-hint" class="hidden"></div>
+    <div id="respawn-overlay" class="hidden"><div class="rip">ELIMINATED</div><div>Respawning in <span id="respawn-count">2.2</span>s…</div><div class="rip-sub">Get ready to rejoin your team.</div></div>
+    <div id="scoreboard" class="hidden"><div class="sb-center"><h3>MATCH SCOREBOARD</h3><div class="sb-cols" id="sb-cols"></div></div><div class="sb-foot"><span><b>TAB</b> HOLD TO VIEW</span></div></div>
+  </div>
+
+  <div id="pause-menu" class="screen hidden">
+    <h2 class="screen-title">PAUSED</h2>
+    <div class="pause-actions panel"><button id="btn-resume" class="btn btn-big">RESUME</button><button id="pause-sound" class="btn" type="button" aria-pressed="true">SOUND: ON</button><label class="trial-pause-help" for="pause-graphics">Graphics <select id="pause-graphics"><option value="auto">Auto</option><option value="low">Low</option><option value="med">Medium</option><option value="high">High</option></select></label><button id="btn-restart" class="btn">RESTART MATCH</button><button id="btn-quit" class="btn">BACK TO MENU</button></div>
+    <p class="trial-pause-help">WASD move · Mouse aim · R reload · 1 / 2 / 3 weapons</p>
+    <div class="footnote"><kbd>ESC</kbd> RESUME</div>
+  </div>
+  <div id="match-end" class="screen hidden">
+    <div class="me-wrap"><div class="me-col"><div class="me-verdict"><h1 id="match-title">MATCH COMPLETE</h1><p id="match-sub" class="big"></p></div><div id="match-stats"></div><div class="me-actions"><button id="btn-again" class="btn btn-big btn-cta">PLAY AGAIN</button><p id="match-next" class="hidden"></p><button id="btn-menu" class="btn">BACK TO MENU</button></div></div></div>
+  </div>
+  <div id="game-container"></div>
+  <script type="module">import './js/main.js';</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "gamer-profile-fps",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "AGPL-3.0",
+  "scripts": {
+    "dev": "python server.py",
+    "build": "node tools/build.mjs",
+    "check": "node --experimental-vm-modules tools/check.mjs && node --test tools/graphics.test.mjs",
+    "assets:audit": "node tools/audit-assets.mjs",
+    "assets:optimize": "node tools/optimize-assets.mjs",
+    "assets:preview": "node tools/preview-assets.mjs"
+  },
+  "devDependencies": { "sharp": "0.35.5" }
+}

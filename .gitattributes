@@ -1,0 +1,10 @@
+* text=auto
+*.png binary
+*.webp binary
+*.glb binary
+*.wasm binary
+*.pck binary
+*.woff2 binary
+*.mp3 binary
+*.wav binary
+*.ogg binary

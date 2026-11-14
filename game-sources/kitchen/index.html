@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3d6ae" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Kitchen Chaos" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <meta name="description" content="Kitchen Chaos — a cozy head-to-head cooking game in your browser." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='36' r='24' fill='%23fff'/><path d='M32 12c-6-8-14-6-14-6s2 8 14 6zm0 0c6-8 14-6 14-6s-2 8-14 6z' fill='%237cc957'/><circle cx='24' cy='36' r='3'/><circle cx='40' cy='36' r='3'/></svg>" />
+    <title>Kitchen Chaos</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" aria-label="Kitchen Chaos game canvas"></canvas>
+
+      <div id="name-tags" aria-hidden="true"></div>
+      <div id="floaters" aria-hidden="true"></div>
+
+      <section id="hud" class="hidden" aria-label="Kitchen status">
+        <header class="tavern-status">
+          <div class="match-scoreboard" aria-label="Match score and time">
+          <div class="coin-badge" id="player-coins"><span class="coin-name">You</span><svg class="score-coin" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#d6ad51" stroke="#98702e" stroke-width="1.2"/><circle cx="12" cy="12" r="7" fill="none" stroke="#f9e5a8" stroke-width="1.2"/><path d="M12 7v10m-2-9h4m-4 8h4" fill="none" stroke="#805c26" stroke-width="1.4" stroke-linecap="round"/></svg><strong class="coin-value">0</strong></div>
+          <div id="hud-timer"><div class="clock-face"><svg viewBox="0 0 64 64" class="clock-ring" aria-hidden="true"><circle cx="32" cy="32" r="27" class="clock-track"/><circle cx="32" cy="32" r="27" class="clock-fill" id="clock-fill"/></svg><strong id="timer-value">2:30</strong></div></div>
+          <div class="coin-badge rival" id="bot-coins"><svg class="score-coin" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#d6ad51" stroke="#98702e" stroke-width="1.2"/><circle cx="12" cy="12" r="7" fill="none" stroke="#f9e5a8" stroke-width="1.2"/><path d="M12 7v10m-2-9h4m-4 8h4" fill="none" stroke="#805c26" stroke-width="1.4" stroke-linecap="round"/></svg><strong class="coin-value">0</strong><span class="coin-name">Chef</span></div>
+          </div>
+          <div id="hud-right"><div id="bot-tickets" hidden></div><button id="pause-button" class="icon-button menu-button" type="button" aria-label="Open kitchen menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Menu</span></button></div>
+        </header>
+        <aside id="hud-left" class="order-board" aria-label="Your recipes">
+          <div class="orders-heading"><h2>Your orders</h2></div>
+          <div id="tickets" tabindex="0" role="list" aria-label="Five-position order tray"></div>
+          <div class="persistent-controls" aria-label="Kitchen controls">
+            <div class="persistent-keyboard">
+              <span><kbd>WASD</kbd> Move</span><span><kbd>E/Space</kbd> Grab / drop</span>
+              <span><kbd>F</kbd> Chop / stir</span><span><kbd>Shift</kbd> Dash</span>
+            </div>
+            <div class="persistent-touch">
+              <span>Stick: Move</span><span>Grab: Pick up / drop</span><span>Hold Chop: Chop / stir</span><span>Dash: Dash</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <div id="banner" class="hidden"></div>
+      <div id="work-hint" class="hidden"></div>
+
+      <section id="title-screen" class="screen">
+        <div class="panel title-panel">
+          <div class="title-crest" aria-hidden="true"><svg viewBox="0 0 80 64"><path d="M13 48 27 19l12 12L50 7l16 41Z" fill="currentColor"/><path d="M8 53h64M25 44h35M7 21l6 5m54 0 6-5M40 58v5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 9 2 4 4 2-4 2-2 4-2-4-4-2 4-2Zm50 0 2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="currentColor"/></svg></div>
+          <h1 class="bubble-title"><span>Kitchen</span> <span>Chaos</span></h1>
+          <p class="tagline">Outcook the Master Chef in 2½ minutes.</p>
+          <div class="versus-row">
+            <div class="versus-card you">
+              <img id="title-player-img" alt="" />
+              <strong>You</strong>
+            </div>
+            <div class="vs">VS</div>
+            <div class="versus-card rival">
+              <img id="title-bot-img" alt="" />
+              <strong>Master Chef</strong>
+            </div>
+          </div>
+          <button id="play-button" class="btn btn-coral" type="button" disabled>Loading kitchen…</button>
+          <div class="controls-help touch-help">
+            <div><kbd>Stick</kbd> move</div>
+            <div><kbd>Grab</kbd> grab &amp; drop</div>
+            <div><kbd>Chop</kbd> chop / stir</div>
+            <div><kbd>Dash</kbd> dash</div>
+          </div>
+          <p class="ios-hint">For fullscreen on iPhone: Share → <strong>Add to Home Screen</strong>.</p>
+          <div class="controls-help key-help">
+            <div><kbd>WASD</kbd> move</div>
+            <div><kbd>E</kbd>/<kbd>Space</kbd> grab &amp; drop</div>
+            <div><kbd>F</kbd> chop / stir</div>
+            <div><kbd>Shift</kbd> dash</div>
+          </div>
+          <div id="load-bar"><div id="load-fill"></div></div>
+        </div>
+      </section>
+
+      <section id="countdown" class="screen hidden" aria-live="assertive"><strong id="countdown-value">3</strong></section>
+
+      <section id="pause-screen" class="screen hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+        <div class="panel small-panel">
+          <h2 id="pause-title" class="bubble-title small"><span>Paused</span></h2>
+          <button id="resume-button" class="btn btn-teal" type="button">Continue cooking</button>
+          <button id="restart-button" class="btn btn-coral" type="button">Restart round</button>
+          <button id="mute-button" class="btn btn-cream" type="button">Sound: On</button>
+          <details id="kitchen-controls" class="kitchen-controls">
+            <summary>Controls</summary>
+            <dl class="controls-keyboard">
+              <dt>Move</dt><dd><kbd>WASD</kbd> / <kbd>Arrows</kbd></dd>
+              <dt>Grab / drop</dt><dd><kbd>E</kbd> / <kbd>Space</kbd></dd>
+              <dt>Chop / stir</dt><dd>Hold <kbd>F</kbd></dd>
+              <dt>Dash</dt><dd><kbd>Shift</kbd></dd>
+              <dt>Pause / continue</dt><dd><kbd>Esc</kbd> / <kbd>P</kbd></dd>
+            </dl>
+            <dl class="controls-touch">
+              <dt>Move</dt><dd>Left stick</dd>
+              <dt>Grab / drop</dt><dd>Grab</dd>
+              <dt>Chop / stir</dt><dd>Hold Chop</dd>
+              <dt>Dash</dt><dd>Dash</dd>
+            </dl>
+          </details>
+        </div>
+      </section>
+
+      <section id="results-screen" class="screen hidden">
+        <div class="panel results-panel">
+          <h2 class="bubble-title" id="results-title"><span>Victory</span></h2>
+          <div class="results-cards">
+            <div class="result-card" id="result-player"></div>
+            <div class="result-card" id="result-bot"></div>
+          </div>
+          <p class="results-sub" id="results-sub">Rematch? The kitchen is still hot.</p>
+          <div class="results-actions">
+            <button id="rematch-button" class="btn btn-coral" type="button">Rematch</button>
+            <button id="lobby-button" class="btn btn-teal" type="button">Back to start</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="rotate-screen" aria-live="polite">
+        <div class="panel small-panel">
+          <div class="rotate-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><rect x="20" y="8" width="24" height="44" rx="5" /><path d="M10 40a24 24 0 0 0 22 16M54 24A24 24 0 0 0 32 8" fill="none" /><path d="M28 56l4 4-4 4M36 8l-4-4 4-4" fill="none" /></svg>
+          </div>
+          <h2 class="bubble-title small"><span>Rotate</span></h2>
+          <p class="tagline">Turn your phone sideways to play in landscape.</p>
+        </div>
+      </section>
+
+      <div id="touch-controls" aria-hidden="true">
+        <div id="touch-stick"><div id="touch-knob"></div></div>
+        <div id="touch-buttons">
+          <button id="dash-button" class="touch-btn small" type="button">Dash</button>
+          <button id="chop-button" class="touch-btn" type="button">Chop</button>
+          <button id="grab-button" class="touch-btn big" type="button">Grab</button>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+

@@ -1,0 +1,378 @@
+{
+  "shell": [
+    {
+      "game": "puzzle",
+      "first": "loss",
+      "best": "win",
+      "bestAttempt": 3,
+      "attempts": 4,
+      "retriesAfterDefeat": 2
+    },
+    {
+      "game": "tower",
+      "first": "loss",
+      "best": "win",
+      "bestAttempt": 3,
+      "attempts": 4,
+      "retriesAfterDefeat": 2
+    },
+    {
+      "game": "kitchen",
+      "first": "loss",
+      "best": "win",
+      "bestAttempt": 3,
+      "attempts": 4,
+      "retriesAfterDefeat": 2
+    },
+    {
+      "game": "racing",
+      "first": "loss",
+      "best": "win",
+      "bestAttempt": 3,
+      "attempts": 4,
+      "retriesAfterDefeat": 2
+    },
+    {
+      "game": "fps",
+      "first": "loss",
+      "best": "win",
+      "bestAttempt": 3,
+      "attempts": 4,
+      "retriesAfterDefeat": 2
+    }
+  ],
+  "tower": {
+    "stages": [
+      {
+        "health": 0.899,
+        "count": 20,
+        "role": "skitter"
+      },
+      {
+        "health": 0.799,
+        "count": 17,
+        "role": "soldier"
+      },
+      {
+        "health": 0.699,
+        "count": 12,
+        "role": "hound"
+      },
+      {
+        "health": 0.599,
+        "count": 10,
+        "role": "carrier"
+      },
+      {
+        "health": 0.499,
+        "count": 7,
+        "role": "berserker"
+      },
+      {
+        "health": 0.399,
+        "count": 5,
+        "role": "shieldbearer"
+      }
+    ],
+    "charging": true,
+    "moved": true,
+    "retriesAfterDefeat": 2,
+    "roundAttempts": [
+      {
+        "reason": "initial",
+        "kind": "ordinary",
+        "clearedWaves": [],
+        "startedAt": 1793304666789,
+        "activeStartMs": 216.5999999999999,
+        "outcome": "ordinary-waves-cleared",
+        "upgradesAtStart": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "endedAt": 1793304666790,
+        "activeMs": 0,
+        "wavesCleared": 0,
+        "bossDamage": 0,
+        "upgradesAtEnd": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        }
+      },
+      {
+        "reason": "boss-initial",
+        "kind": "boss",
+        "clearedWaves": [],
+        "startedAt": 1793304666790,
+        "activeStartMs": 216.5999999999999,
+        "outcome": "breached",
+        "upgradesAtStart": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "endedAt": 1793304666795,
+        "activeMs": 12.300000001490162,
+        "wavesCleared": 0,
+        "bossDamage": 0.7,
+        "upgradesAtEnd": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        }
+      },
+      {
+        "reason": "boss-retry",
+        "kind": "boss",
+        "clearedWaves": [],
+        "startedAt": 1793304666799,
+        "activeStartMs": 229.70000000223513,
+        "outcome": "breached",
+        "upgradesAtStart": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "endedAt": 1793304666800,
+        "activeMs": 1.800000000745058,
+        "wavesCleared": 0,
+        "bossDamage": 0,
+        "upgradesAtEnd": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        }
+      },
+      {
+        "reason": "boss-retry",
+        "kind": "boss",
+        "clearedWaves": [],
+        "startedAt": 1793304666818,
+        "activeStartMs": 232.0000000029802,
+        "outcome": null,
+        "upgradesAtStart": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        }
+      }
+    ],
+    "combat": {
+      "shotsFired": 0,
+      "effectiveDamage": {
+        "arrow": 10,
+        "chain": 8
+      },
+      "overkillDamage": {
+        "arrow": 10,
+        "chain": 0
+      },
+      "hits": {
+        "arrow": 1,
+        "chain": 1
+      },
+      "killsBySource": {},
+      "frostEnemySeconds": 0
+    },
+    "analysis": {
+      "label": "No core upgrades + No superpowers",
+      "interpretation": "Describes observed upgrade allocation; it does not prove intent, effectiveness or enjoyment.",
+      "groups": {
+        "core": {
+          "spent": 0,
+          "purchases": 0,
+          "levels": {
+            "damage": 0,
+            "cooldown": 0,
+            "speed": 0,
+            "range": 0
+          },
+          "byUpgrade": [
+            {
+              "id": "damage",
+              "label": "Power",
+              "purchases": 0,
+              "spent": 0
+            },
+            {
+              "id": "cooldown",
+              "label": "Fire rate",
+              "purchases": 0,
+              "spent": 0
+            },
+            {
+              "id": "speed",
+              "label": "Shot speed",
+              "purchases": 0,
+              "spent": 0
+            },
+            {
+              "id": "range",
+              "label": "Reach",
+              "purchases": 0,
+              "spent": 0
+            }
+          ]
+        },
+        "superpowers": {
+          "spent": 0,
+          "purchases": 0,
+          "levels": {
+            "splash": 0,
+            "lightning": 0,
+            "slow": 0
+          },
+          "byUpgrade": [
+            {
+              "id": "splash",
+              "label": "Blast",
+              "purchases": 0,
+              "spent": 0
+            },
+            {
+              "id": "lightning",
+              "label": "Chain",
+              "purchases": 0,
+              "spent": 0
+            },
+            {
+              "id": "slow",
+              "label": "Frost",
+              "purchases": 0,
+              "spent": 0
+            }
+          ]
+        }
+      },
+      "totalSpent": 0,
+      "coreSpendPercent": 0,
+      "opening": [],
+      "firstSuperpower": null,
+      "byRound": [
+        {
+          "round": 1,
+          "core": {
+            "spent": 0,
+            "sequence": []
+          },
+          "superpowers": {
+            "spent": 0,
+            "sequence": []
+          }
+        },
+        {
+          "round": 5,
+          "core": {
+            "spent": 0,
+            "sequence": []
+          },
+          "superpowers": {
+            "spent": 0,
+            "sequence": []
+          }
+        },
+        {
+          "round": 6,
+          "core": {
+            "spent": 0,
+            "sequence": []
+          },
+          "superpowers": {
+            "spent": 0,
+            "sequence": []
+          }
+        }
+      ],
+      "planChanges": [
+        {
+          "type": "life-lost",
+          "round": 6,
+          "at": 1793304666795,
+          "upgrades": {
+            "damage": 0,
+            "cooldown": 0,
+            "speed": 0,
+            "range": 0,
+            "splash": 0,
+            "lightning": 0,
+            "slow": 0
+          }
+        },
+        {
+          "type": "retry",
+          "round": 6,
+          "at": 1793304666797,
+          "upgrades": {
+            "damage": 0,
+            "cooldown": 0,
+            "speed": 0,
+            "range": 0,
+            "splash": 0,
+            "lightning": 0,
+            "slow": 0
+          },
+          "decisionDelayMs": 2
+        },
+        {
+          "type": "life-lost",
+          "round": 6,
+          "at": 1793304666800,
+          "upgrades": {
+            "damage": 0,
+            "cooldown": 0,
+            "speed": 0,
+            "range": 0,
+            "splash": 0,
+            "lightning": 0,
+            "slow": 0
+          }
+        },
+        {
+          "type": "retry",
+          "round": 6,
+          "at": 1793304666810,
+          "upgrades": {
+            "damage": 0,
+            "cooldown": 0,
+            "speed": 0,
+            "range": 0,
+            "splash": 0,
+            "lightning": 0,
+            "slow": 0
+          },
+          "decisionDelayMs": 11
+        }
+      ]
+    }
+  },
+  "errors": []
+}

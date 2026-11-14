@@ -1,0 +1,309 @@
+{
+  "run": {
+    "version": 1,
+    "id": "tower-replay-browser",
+    "results": [
+      {
+        "gameId": "puzzle",
+        "outcome": "win",
+        "finishedAt": 1793302617759
+      },
+      {
+        "gameId": "tower",
+        "outcome": "loss",
+        "finishedAt": 1793302624017
+      }
+    ],
+    "towerReplays": [
+      {
+        "id": "a7e1b016-a8fa-4b8e-a9db-d43ef97610fa",
+        "startedAt": 1793302624439,
+        "outcome": "win",
+        "finishedAt": 1793302625593
+      }
+    ],
+    "updatedAt": 1793302625593
+  },
+  "metrics": {
+    "version": 1,
+    "sessions": [
+      {
+        "version": "tower-siege-2026-10-v1",
+        "id": "754c1ced-d722-4522-866a-e8a0895d31ae",
+        "groupId": "tower-replay-browser",
+        "collectionAttemptId": "f11b56e0-abe8-4b2f-a081-1b3ab663364e",
+        "replayId": null,
+        "previousCampaignId": null,
+        "choiceDelayMs": null,
+        "reason": "initial-or-reload",
+        "startedAt": 1793302619340,
+        "endedAt": 1793302624013,
+        "outcome": "loss",
+        "difficulty": "MEDIUM",
+        "viewport": {
+          "width": 1280,
+          "height": 650,
+          "dpr": 1
+        },
+        "input": {
+          "pointer": "fine"
+        },
+        "activeMs": 383.79999999999995,
+        "livesLost": 3,
+        "livesRemaining": 0,
+        "roundReached": 1,
+        "retries": 2,
+        "killsByFamily": {
+          "skitter": 1
+        },
+        "bestBossDamage": 0,
+        "bossAttempts": [],
+        "purchases": [
+          {
+            "id": "damage",
+            "cost": 15,
+            "level": 1,
+            "round": 1,
+            "at": 1793302619971,
+            "activeMs": 284
+          }
+        ],
+        "deniedPurchases": 1,
+        "rounds": [
+          {
+            "round": 1,
+            "outcome": "breached",
+            "totalWaves": 3,
+            "clearedWaves": [],
+            "activeMs": 383.79999999999995,
+            "livesLost": 3,
+            "retries": 2,
+            "killsByFamily": {
+              "skitter": 1
+            },
+            "purchases": [
+              {
+                "id": "damage",
+                "cost": 15,
+                "level": 1,
+                "round": 1,
+                "at": 1793302619971,
+                "activeMs": 284
+              }
+            ],
+            "deniedPurchases": 1
+          }
+        ],
+        "events": [
+          {
+            "type": "life-lost",
+            "at": 1793302620992,
+            "round": 1,
+            "activeMs": 384,
+            "upgrades": {
+              "damage": 1,
+              "cooldown": 0,
+              "speed": 0,
+              "range": 0,
+              "splash": 0,
+              "lightning": 0,
+              "slow": 0
+            }
+          },
+          {
+            "type": "retry",
+            "at": 1793302620997,
+            "round": 1,
+            "activeMs": 384,
+            "boss": false,
+            "decisionDelayMs": 5,
+            "upgrades": {
+              "damage": 1,
+              "cooldown": 0,
+              "speed": 0,
+              "range": 0,
+              "splash": 0,
+              "lightning": 0,
+              "slow": 0
+            }
+          },
+          {
+            "type": "life-lost",
+            "at": 1793302620998,
+            "round": 1,
+            "activeMs": 384,
+            "upgrades": {
+              "damage": 0,
+              "cooldown": 0,
+              "speed": 0,
+              "range": 0,
+              "splash": 0,
+              "lightning": 0,
+              "slow": 0
+            }
+          },
+          {
+            "type": "retry",
+            "at": 1793302620999,
+            "round": 1,
+            "activeMs": 384,
+            "boss": false,
+            "decisionDelayMs": 1,
+            "upgrades": {
+              "damage": 0,
+              "cooldown": 0,
+              "speed": 0,
+              "range": 0,
+              "splash": 0,
+              "lightning": 0,
+              "slow": 0
+            }
+          },
+          {
+            "type": "life-lost",
+            "at": 1793302621000,
+            "round": 1,
+            "activeMs": 384,
+            "upgrades": {
+              "damage": 0,
+              "cooldown": 0,
+              "speed": 0,
+              "range": 0,
+              "splash": 0,
+              "lightning": 0,
+              "slow": 0
+            }
+          },
+          {
+            "type": "campaign-ended",
+            "at": 1793302624013,
+            "round": 1,
+            "activeMs": 384,
+            "outcome": "loss"
+          }
+        ],
+        "captureState": "Campaign ended",
+        "storageAvailable": true,
+        "score": {
+          "waves": 0,
+          "boss": 0,
+          "survival": 0,
+          "total": 0,
+          "maximum": 1000
+        },
+        "finalUpgrades": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "coinsRemaining": 150,
+        "rawKillScore": 0
+      },
+      {
+        "version": "tower-siege-2026-10-v1",
+        "id": "2b79f652-1720-415c-afd0-d8f5ad83beb0",
+        "groupId": "tower-replay-browser",
+        "collectionAttemptId": "f4151b5c-1368-4180-a7c2-071f9ee17a3a",
+        "replayId": "a7e1b016-a8fa-4b8e-a9db-d43ef97610fa",
+        "previousCampaignId": "754c1ced-d722-4522-866a-e8a0895d31ae",
+        "choiceDelayMs": 1511,
+        "reason": "replay-after-loss",
+        "startedAt": 1793302625524,
+        "endedAt": 1793302625592,
+        "outcome": "win",
+        "difficulty": "MEDIUM",
+        "viewport": {
+          "width": 1280,
+          "height": 650,
+          "dpr": 1
+        },
+        "input": {
+          "pointer": "fine"
+        },
+        "activeMs": 544.9999999985099,
+        "livesLost": 0,
+        "livesRemaining": 3,
+        "roundReached": 6,
+        "retries": 0,
+        "killsByFamily": {},
+        "bestBossDamage": 1,
+        "bossAttempts": [],
+        "purchases": [],
+        "deniedPurchases": 0,
+        "rounds": [
+          {
+            "round": 1,
+            "outcome": "in-progress",
+            "totalWaves": 3,
+            "clearedWaves": [],
+            "activeMs": 544.9999999985099,
+            "livesLost": 0,
+            "retries": 0,
+            "killsByFamily": {},
+            "purchases": [],
+            "deniedPurchases": 0
+          },
+          {
+            "round": 6,
+            "outcome": "ordinary-waves-cleared",
+            "totalWaves": 3,
+            "clearedWaves": [
+              1,
+              2,
+              3
+            ],
+            "activeMs": 0,
+            "livesLost": 0,
+            "retries": 0,
+            "killsByFamily": {},
+            "purchases": [],
+            "deniedPurchases": 0
+          }
+        ],
+        "events": [
+          {
+            "type": "campaign-ended",
+            "at": 1793302625592,
+            "round": 1,
+            "activeMs": 545,
+            "outcome": "win"
+          }
+        ],
+        "captureState": "Campaign ended",
+        "storageAvailable": true,
+        "score": {
+          "waves": 100,
+          "boss": 250,
+          "survival": 150,
+          "total": 500,
+          "maximum": 1000
+        },
+        "finalUpgrades": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "coinsRemaining": 150,
+        "rawKillScore": 0
+      }
+    ]
+  },
+  "errors": [],
+  "verified": [
+    "loss-to-replay-to-win",
+    "original result preserved",
+    "plain popup",
+    "upgrade and denial",
+    "kills",
+    "life losses and retries",
+    "reload and kitchen continuation"
+  ]
+}

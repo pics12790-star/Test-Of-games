@@ -1,0 +1,182 @@
+[
+  {
+    "id": "W1",
+    "category": "Voice set A \u2014 VoiceBosch",
+    "title": "Headshot",
+    "duration": 1.15,
+    "file": "audio/W1.wav",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Recorded announcer performance; audition the delivery. Attribution/share-alike applies to edited audio.",
+    "sources": [
+      {
+        "creator": "VoiceBosch",
+        "url": "https://opengameart.org/content/warlord-video-game-announcer",
+        "source": "09._headshot.wav",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ],
+    "sha256": "697e7615c0f9ac5e9d3f800dcd14276d21f1fc14fb264d29505446879fc24c06"
+  },
+  {
+    "id": "W2",
+    "category": "Voice set A \u2014 VoiceBosch",
+    "title": "Double kill",
+    "duration": 1.125,
+    "file": "audio/W2.wav",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Recorded announcer performance; audition the delivery. Attribution/share-alike applies to edited audio.",
+    "sources": [
+      {
+        "creator": "VoiceBosch",
+        "url": "https://opengameart.org/content/warlord-video-game-announcer",
+        "source": "03._double_kill.wav",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ],
+    "sha256": "a1d683010d3c44dbaec35f022c90390e52b416c9e7c0e9ecf1fd538984743283"
+  },
+  {
+    "id": "W3",
+    "category": "Voice set A \u2014 VoiceBosch",
+    "title": "Triple kill",
+    "duration": 1.33,
+    "file": "audio/W3.wav",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Recorded announcer performance; audition the delivery. Attribution/share-alike applies to edited audio.",
+    "sources": [
+      {
+        "creator": "VoiceBosch",
+        "url": "https://opengameart.org/content/warlord-video-game-announcer",
+        "source": "04._triple_kill.wav",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ],
+    "sha256": "62046879de6a7788331c1e272bef5f1f2403c7c195e1a206108eab7af9a8ea64"
+  },
+  {
+    "id": "W4",
+    "category": "Voice set A \u2014 VoiceBosch",
+    "title": "Start",
+    "duration": 0.785,
+    "file": "audio/W4.wav",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Recorded announcer performance; audition the delivery. Attribution/share-alike applies to edited audio.",
+    "sources": [
+      {
+        "creator": "VoiceBosch",
+        "url": "https://opengameart.org/content/warlord-video-game-announcer",
+        "source": "01._start.wav",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ],
+    "sha256": "7dc21e8c12b86e37ccd5d860226c154538fa2682981450b170b603a367834300"
+  },
+  {
+    "id": "W5",
+    "category": "Voice set A \u2014 VoiceBosch",
+    "title": "Round winner",
+    "duration": 1.45,
+    "file": "audio/W5.wav",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Recorded announcer performance; audition the delivery. Attribution/share-alike applies to edited audio.",
+    "sources": [
+      {
+        "creator": "VoiceBosch",
+        "url": "https://opengameart.org/content/warlord-video-game-announcer",
+        "source": "19._round_winner.wav",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ],
+    "sha256": "58e8c541f04b890be6a268b65f383191085aebaed48304279b5818f3743bb783"
+  },
+  {
+    "id": "W6",
+    "category": "Voice set A \u2014 VoiceBosch",
+    "title": "Mission failed",
+    "duration": 1.435,
+    "file": "audio/W6.wav",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Recorded announcer performance; audition the delivery. Attribution/share-alike applies to edited audio.",
+    "sources": [
+      {
+        "creator": "VoiceBosch",
+        "url": "https://opengameart.org/content/warlord-video-game-announcer",
+        "source": "20._mission_failed.wav",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ],
+    "sha256": "ca1d26153ab289b59d224a454f6c7032b494f290623f158fb6c53870b10f4710"
+  },
+  {
+    "id": "M1",
+    "category": "Round voice \u2014 Male",
+    "title": "Ready",
+    "duration": 0.713,
+    "file": "audio/M1.wav",
+    "licence": "CC0-1.0",
+    "note": "Original regular voiceover pack; this is a different take from the previous Fighter pack.",
+    "sources": [
+      {
+        "creator": "Kenney.nl \u2014 Male voice",
+        "url": "https://opengameart.org/content/voiceover-pack-40-lines",
+        "source": "Male/ready.ogg",
+        "licence": "CC0-1.0"
+      }
+    ],
+    "sha256": "94f31daa693127719b840149cc2fa89326df3ae6323068d8d13f8ee9877f30ee"
+  },
+  {
+    "id": "M5",
+    "category": "Round voice \u2014 Male",
+    "title": "Go",
+    "duration": 0.64,
+    "file": "audio/M5.wav",
+    "licence": "CC0-1.0",
+    "note": "Original regular voiceover pack; this is a different take from the previous Fighter pack.",
+    "sources": [
+      {
+        "creator": "Kenney.nl \u2014 Male voice",
+        "url": "https://opengameart.org/content/voiceover-pack-40-lines",
+        "source": "Male/go.ogg",
+        "licence": "CC0-1.0"
+      }
+    ],
+    "sha256": "3706c6a65b045ca1ae7a05d969fc7529e4c66c3c0f70bfd307f9af1aa199a470"
+  },
+  {
+    "id": "C1",
+    "category": "Optional feedback alternatives",
+    "title": "Kill feedback A \u2014 short tick",
+    "duration": 0.05,
+    "file": "audio/C1.wav",
+    "licence": "CC0-1.0",
+    "note": "Quiet non-vocal alternative for audition; no metal-impact candidates included.",
+    "sources": [
+      {
+        "creator": "Kenney.nl",
+        "url": "https://opengameart.org/content/interface-sounds",
+        "source": "interface-sounds/tick_002.ogg",
+        "licence": "CC0-1.0"
+      }
+    ],
+    "sha256": "39b5b4e4f3984fea732016b8eef44f68d345fd47dfa06fdd7d4888b2101e987e"
+  },
+  {
+    "id": "C3",
+    "category": "Optional feedback alternatives",
+    "title": "Respawn A \u2014 clothing movement",
+    "duration": 0.39,
+    "file": "audio/C3.wav",
+    "licence": "CC0-1.0",
+    "note": "Quiet non-vocal alternative for audition; no metal-impact candidates included.",
+    "sources": [
+      {
+        "creator": "Kenney.nl",
+        "url": "https://opengameart.org/content/50-rpg-sound-effects",
+        "source": "rpg-audio/cloth2.ogg",
+        "licence": "CC0-1.0"
+      }
+    ],
+    "sha256": "4251499749e299d429a36eadc8c2c11a7b38efc0a63ca42ed39a3b79dbdb21c7"
+  }
+]

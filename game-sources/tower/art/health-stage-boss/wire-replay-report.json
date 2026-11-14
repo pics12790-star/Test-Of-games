@@ -1,0 +1,116 @@
+{
+  "errors": [],
+  "state": {
+    "version": 2,
+    "order": "123854697",
+    "level": 0,
+    "elapsedMs": 63.400000002235174,
+    "results": [
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending"
+    ],
+    "finished": false,
+    "metricsId": "mvtzemjy-adics4ba",
+    "circuit": {
+      "end": {
+        "x": 110,
+        "y": 360
+      },
+      "attachments": [
+        {
+          "node": 2,
+          "side": -1
+        },
+        {
+          "node": 3,
+          "side": -1
+        }
+      ]
+    }
+  },
+  "saves": [
+    {
+      "key": "gamer-profile:circuit-link:session:v2:wire-replay-check:replay:retry-1:qa",
+      "value": {
+        "version": 2,
+        "order": "123854697",
+        "level": 0,
+        "elapsedMs": 3.199999999254942,
+        "results": [
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending"
+        ],
+        "finished": false,
+        "metricsId": "mvtzemjy-adics4ba",
+        "circuit": {
+          "end": {
+            "x": 110,
+            "y": 360
+          },
+          "attachments": [
+            {
+              "node": 2,
+              "side": -1
+            },
+            {
+              "node": 3,
+              "side": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "gamer-profile:circuit-link:session:v2:wire-replay-check:qa",
+      "value": {
+        "version": 2,
+        "order": "123854697",
+        "level": 1,
+        "elapsedMs": 516,
+        "results": [
+          "skipped",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending",
+          "pending"
+        ],
+        "finished": false,
+        "metricsId": "mvtzelx5-3qj8iw08",
+        "circuit": {
+          "end": {
+            "x": 110,
+            "y": 360
+          },
+          "attachments": [
+            {
+              "node": 3,
+              "side": -1
+            },
+            {
+              "node": 4,
+              "side": -1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

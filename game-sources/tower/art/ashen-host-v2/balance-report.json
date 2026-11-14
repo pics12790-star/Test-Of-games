@@ -1,0 +1,1775 @@
+{
+  "scope": "Default MEDIUM difficulty. Unmodified combat, currency, waves, upgrades, boss and lives. Art is five percent larger than the previous collection baseline.",
+  "method": "Seeded LCG random source, actual Game.update at 1/60-second steps, legal purchases limited to one per 0.5 seconds, normal three-life retry behavior. Headless browser simulation; these results are not human win-rate measurements.",
+  "initial": {
+    "difficulty": "MEDIUM",
+    "frameStep": "1/60 second",
+    "purchaseCadence": "one purchase per 0.5 seconds",
+    "summary": {
+      "damage-first": {
+        "runs": 20,
+        "wins": 8,
+        "minimumLives": 0,
+        "levels": [
+          4,
+          6
+        ],
+        "maxRetries": 2,
+        "bossCombatSeconds": [
+          1.28,
+          1.28,
+          1.28,
+          1.28,
+          1.28,
+          1.28,
+          1.18,
+          1.28
+        ]
+      },
+      "no-upgrades": {
+        "runs": 3,
+        "wins": 0,
+        "minimumLives": 0,
+        "levels": [
+          3,
+          2
+        ],
+        "maxRetries": 2,
+        "bossCombatSeconds": []
+      }
+    },
+    "runs": [
+      {
+        "policy": "damage-first",
+        "seed": 1,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 187,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 9,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 252.1
+      },
+      {
+        "policy": "damage-first",
+        "seed": 2,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 186,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 3,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 190,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 4,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 187,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 9,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 252.1
+      },
+      {
+        "policy": "damage-first",
+        "seed": 5,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 336,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 241749.99999995084,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "damage-first",
+        "seed": 6,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 184,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 7,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 182,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 8,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 301,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 246616.66666661468,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "damage-first",
+        "seed": 9,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 179,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 10,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 172,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 11,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 184,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 12,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 181,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 13,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 282,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 242283.33333328387,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "damage-first",
+        "seed": 14,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 183,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 15,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 1,
+        "retries": 2,
+        "seconds": 305,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 264333.3333332749,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "damage-first",
+        "seed": 16,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 324,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 231083.3333332904,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "damage-first",
+        "seed": 17,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 1,
+        "retries": 2,
+        "seconds": 350,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 259266.6666666073,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "damage-first",
+        "seed": 18,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 304,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 245333.3333332821,
+          "damage": 139.63163801447473,
+          "cooldown": 195.0699916462118,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.18,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 15,
+          "speed": 2,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 185.32
+      },
+      {
+        "policy": "damage-first",
+        "seed": 19,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 189,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 18,
+          "cooldown": 8,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 77.84,
+        "cooldown": 265.37
+      },
+      {
+        "policy": "damage-first",
+        "seed": 20,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 1,
+        "retries": 2,
+        "seconds": 361,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 274349.9999999532,
+          "damage": 139.63163801447473,
+          "cooldown": 205.3368333118019,
+          "range": 150
+        },
+        "bossCombatSeconds": 1.28,
+        "upgrades": {
+          "damage": 22,
+          "cooldown": 14,
+          "speed": 3,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 139.63,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "no-upgrades",
+        "seed": 1,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 3,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 128,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 2,
+        "cooldown": 400
+      },
+      {
+        "policy": "no-upgrades",
+        "seed": 2,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 2,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 122,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 2,
+        "cooldown": 400
+      },
+      {
+        "policy": "no-upgrades",
+        "seed": 3,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 2,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 112,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 0,
+          "cooldown": 0,
+          "speed": 0,
+          "range": 0,
+          "splash": 0,
+          "lightning": 0,
+          "slow": 0
+        },
+        "damage": 2,
+        "cooldown": 400
+      }
+    ]
+  },
+  "strategies": {
+    "difficulty": "MEDIUM",
+    "frameStep": "1/60 second",
+    "purchaseCadence": "one purchase per 0.5 seconds",
+    "summary": {
+      "balanced": {
+        "runs": 20,
+        "wins": 12,
+        "minimumLives": 0,
+        "levels": [
+          6,
+          4
+        ],
+        "maxRetries": 2,
+        "bossCombatSeconds": [
+          1.62,
+          1.62,
+          1.62,
+          1.5,
+          1.62,
+          1.62,
+          1.62,
+          1.62,
+          1.62,
+          1.62,
+          1.62,
+          1.62
+        ]
+      },
+      "range-chain": {
+        "runs": 20,
+        "wins": 20,
+        "minimumLives": 2,
+        "levels": [
+          6
+        ],
+        "maxRetries": 1,
+        "bossCombatSeconds": [
+          1.73,
+          1.62,
+          1.93,
+          1.62,
+          1.93,
+          1.93,
+          1.73,
+          1.93,
+          1.93,
+          1.93,
+          1.73,
+          1.73,
+          1.73,
+          1.62,
+          1.73,
+          1.93,
+          1.73,
+          1.62,
+          1.73,
+          1.62
+        ]
+      }
+    },
+    "runs": [
+      {
+        "policy": "balanced",
+        "seed": 1,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 329,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 241733.3333332842,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 2,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 263,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 218083.33333329795,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 3,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 1,
+        "retries": 2,
+        "seconds": 345,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 277716.6666666238,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 4,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 257,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 219216.66666663063,
+          "damage": 120.81012001258672,
+          "cooldown": 216.14403506505465,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.5,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 5,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 176,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 14,
+          "cooldown": 9,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 42.5,
+        "cooldown": 252.1
+      },
+      {
+        "policy": "balanced",
+        "seed": 6,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 177,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 14,
+          "cooldown": 9,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 42.5,
+        "cooldown": 252.1
+      },
+      {
+        "policy": "balanced",
+        "seed": 7,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 181,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 15,
+          "cooldown": 7,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 49.58,
+        "cooldown": 279.33
+      },
+      {
+        "policy": "balanced",
+        "seed": 8,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 287,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 245249.9999999488,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 9,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 1,
+        "retries": 2,
+        "seconds": 304,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 263266.66666660697,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 3,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "balanced",
+        "seed": 10,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 170,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 15,
+          "cooldown": 6,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 49.58,
+        "cooldown": 294.04
+      },
+      {
+        "policy": "balanced",
+        "seed": 11,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 293,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 215799.99999996595,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 12,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 284,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 243999.99999994953,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "balanced",
+        "seed": 13,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 295,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 203699.999999973,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "balanced",
+        "seed": 14,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 183,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 15,
+          "cooldown": 7,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 49.58,
+        "cooldown": 279.33
+      },
+      {
+        "policy": "balanced",
+        "seed": 15,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 282,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 241333.33333328442,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 16,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 181,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 14,
+          "cooldown": 9,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 42.5,
+        "cooldown": 252.1
+      },
+      {
+        "policy": "balanced",
+        "seed": 17,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 320,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 242433.33333328378,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 13,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "balanced",
+        "seed": 18,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 250,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 212199.99999996804,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 2,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "balanced",
+        "seed": 19,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 192,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 15,
+          "cooldown": 7,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 49.58,
+        "cooldown": 279.33
+      },
+      {
+        "policy": "balanced",
+        "seed": 20,
+        "state": "GAME_OVER_TRANSITION",
+        "level": 4,
+        "lives": 0,
+        "retries": 2,
+        "seconds": 185,
+        "boss": null,
+        "bossCombatSeconds": null,
+        "upgrades": {
+          "damage": 14,
+          "cooldown": 9,
+          "speed": 0,
+          "range": 1,
+          "splash": 1,
+          "lightning": 1,
+          "slow": 0
+        },
+        "damage": 42.5,
+        "cooldown": 252.1
+      },
+      {
+        "policy": "range-chain",
+        "seed": 1,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 261,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 211366.6666666352,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 2,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 257,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 219483.33333329714,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 3,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 285,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 243566.66666661645,
+          "damage": 104.44358261964064,
+          "cooldown": 216.14403506505465,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 13,
+          "speed": 3,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "range-chain",
+        "seed": 4,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 285,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 207116.66666663767,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 5,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 265,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 214999.9999999664,
+          "damage": 104.44358261964064,
+          "cooldown": 205.3368333118019,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 14,
+          "speed": 2,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "range-chain",
+        "seed": 6,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 300,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 242866.66666661686,
+          "damage": 104.44358261964064,
+          "cooldown": 216.14403506505465,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 13,
+          "speed": 3,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "range-chain",
+        "seed": 7,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 256,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 203116.66666664,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 11,
+          "speed": 2,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 227.52
+      },
+      {
+        "policy": "range-chain",
+        "seed": 8,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 279,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 236483.33333328724,
+          "damage": 104.44358261964064,
+          "cooldown": 216.14403506505465,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 13,
+          "speed": 3,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "range-chain",
+        "seed": 9,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 245,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 201216.6666666411,
+          "damage": 104.44358261964064,
+          "cooldown": 216.14403506505465,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 13,
+          "speed": 3,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "range-chain",
+        "seed": 10,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 250,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 205883.33333330505,
+          "damage": 104.44358261964064,
+          "cooldown": 205.3368333118019,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 14,
+          "speed": 2,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 195.07
+      },
+      {
+        "policy": "range-chain",
+        "seed": 11,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 292,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 218116.66666663127,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 12,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 283,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 203683.33333330633,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 13,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 296,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 208133.33333330374,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 14,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 302,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 216233.33333329903,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 15,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 278,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 235333.3333332879,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 16,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 321,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 239166.666666619,
+          "damage": 104.44358261964064,
+          "cooldown": 216.14403506505465,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.93,
+        "upgrades": {
+          "damage": 20,
+          "cooldown": 13,
+          "speed": 3,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 104.44,
+        "cooldown": 205.34
+      },
+      {
+        "policy": "range-chain",
+        "seed": 17,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 250,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 208899.99999996996,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 11,
+          "speed": 2,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 227.52
+      },
+      {
+        "policy": "range-chain",
+        "seed": 18,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 262,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 212249.99999996801,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 19,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 3,
+        "retries": 0,
+        "seconds": 268,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 219566.66666663042,
+          "damage": 120.81012001258672,
+          "cooldown": 239.49477569535145,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.73,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      },
+      {
+        "policy": "range-chain",
+        "seed": 20,
+        "state": "VICTORY",
+        "level": 6,
+        "lives": 2,
+        "retries": 1,
+        "seconds": 334,
+        "boss": {
+          "maxHealth": 966,
+          "speed": 8.8326464256,
+          "spawnTime": 256016.6666666092,
+          "damage": 120.81012001258672,
+          "cooldown": 227.52003691058385,
+          "range": 170
+        },
+        "bossCombatSeconds": 1.62,
+        "upgrades": {
+          "damage": 21,
+          "cooldown": 12,
+          "speed": 1,
+          "range": 1,
+          "splash": 0,
+          "lightning": 2,
+          "slow": 0
+        },
+        "damage": 120.81,
+        "cooldown": 216.14
+      }
+    ]
+  },
+  "conclusion": "Winnable. Range-chain strategy won all 20 seeds with 2-3 lives left. Round 4 is the main difficulty spike for the damage-first policy; the 966-health final boss dies in roughly 1.6-1.9 seconds after the first hit for range-chain. No combat-balance changes applied."
+}

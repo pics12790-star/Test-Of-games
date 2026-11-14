@@ -1,0 +1,66 @@
+{
+  "errors": [],
+  "session": {
+    "version": "tower-siege-2026-10-v1",
+    "id": "7d19f889-70ec-4a48-8e23-5ac7ef7fca87",
+    "groupId": "standalone",
+    "collectionAttemptId": null,
+    "replayId": null,
+    "previousCampaignId": "80b76002-bfce-459c-95c3-d3335c731893",
+    "choiceDelayMs": 69,
+    "reason": "replay-after-loss",
+    "startedAt": 1793302715754,
+    "endedAt": null,
+    "outcome": null,
+    "difficulty": "MEDIUM",
+    "viewport": {
+      "width": 1280,
+      "height": 720,
+      "dpr": 1
+    },
+    "input": {
+      "pointer": "fine"
+    },
+    "activeMs": 0,
+    "livesLost": 0,
+    "livesRemaining": 3,
+    "roundReached": 1,
+    "retries": 0,
+    "killsByFamily": {},
+    "bestBossDamage": 0,
+    "bossAttempts": [],
+    "purchases": [],
+    "deniedPurchases": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "outcome": "in-progress",
+        "totalWaves": 3,
+        "clearedWaves": [],
+        "activeMs": 0,
+        "livesLost": 0,
+        "retries": 0,
+        "killsByFamily": {},
+        "purchases": [],
+        "deniedPurchases": 0
+      }
+    ],
+    "events": [],
+    "captureState": "Paused / menu",
+    "storageAvailable": true,
+    "score": {
+      "waves": 0,
+      "boss": 0,
+      "survival": 0,
+      "total": 0,
+      "maximum": 1000
+    }
+  },
+  "verified": [
+    "replay after victory",
+    "replay after defeat",
+    "score resets",
+    "standalone popup",
+    "JSON export"
+  ]
+}

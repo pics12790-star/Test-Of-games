@@ -1,0 +1,53 @@
+{
+  "tool": "built-in image_gen",
+  "icons": [
+    {
+      "id": "racing",
+      "prompt": "A red go kart whooshing diagonally along a short curved dark asphalt road with white speed streaks. Rough early-2000s arcade 3D game icon, low polygon chunky wheels, purple small speed accents.",
+      "finalPrompt": "Use case: stylized-concept. Asset type: ONE desktop game shortcut icon, square canvas, actual transparent background. Subject: A red go kart whooshing diagonally along a short curved dark asphalt road with white speed streaks. Rough early-2000s arcade 3D game icon, low polygon chunky wheels, purple small speed accents. Centered isolated compact silhouette filling 80% of canvas, readable at 64x64 pixels. Modest actual indie-game desktop icon, intentionally uncomplicated and slightly scrappy, not a polished app-store logo. No lettering, no labels, no rounded-square badge, no frame, no watermark, no elaborate gloss. Keep all object edges inside canvas. Export with genuine transparent alpha.",
+      "finalAsset": "assets/games/racing.webp",
+      "processing": "128px bounding box, transparent lossless WebP; nearest for cat, Lanczos for other images",
+      "generationFile": "exec-28e4301b-5e91-412e-bd7d-25381c4d99d7.png"
+    },
+    {
+      "id": "fps",
+      "prompt": "A chunky AK-style game rifle angled across a pale blue swimming pool corner with a small orange stylized muzzle flash. Rough painted 2000s shooter desktop icon, simple shapes. No people.",
+      "finalPrompt": "Use case: stylized-concept. Asset type: ONE desktop game shortcut icon, square canvas, actual transparent background. Subject: A chunky AK-style game rifle angled across a pale blue swimming pool corner with a small orange stylized muzzle flash. Rough painted 2000s shooter desktop icon, simple shapes. No people. Centered isolated compact silhouette filling 80% of canvas, readable at 64x64 pixels. Modest actual indie-game desktop icon, intentionally uncomplicated and slightly scrappy, not a polished app-store logo. No lettering, no labels, no rounded-square badge, no frame, no watermark, no elaborate gloss. Keep all object edges inside canvas. Export with genuine transparent alpha.",
+      "finalAsset": "assets/games/fps.webp",
+      "processing": "128px bounding box, transparent lossless WebP; nearest for cat, Lanczos for other images",
+      "generationFile": "exec-6319666d-4e90-425c-992c-acc18126a5e6.png"
+    },
+    {
+      "id": "kitchen",
+      "prompt": "A bubbling iron cooking pot with a wooden spoon and two vegetables, warm terracotta and sage palette, slightly rough hand-painted cozy tavern game art.",
+      "finalPrompt": "Use case: stylized-concept. Asset type: ONE desktop game shortcut icon, square canvas, actual transparent background. Subject: A bubbling iron cooking pot with a wooden spoon and two vegetables, warm terracotta and sage palette, slightly rough hand-painted cozy tavern game art. Centered isolated compact silhouette filling 80% of canvas, readable at 64x64 pixels. Modest actual indie-game desktop icon, intentionally uncomplicated and slightly scrappy, not a polished app-store logo. No lettering, no labels, no rounded-square badge, no frame, no watermark, no elaborate gloss. Keep all object edges inside canvas. Export with genuine transparent alpha.",
+      "finalAsset": "assets/games/kitchen.webp",
+      "processing": "128px bounding box, transparent lossless WebP; nearest for cat, Lanczos for other images",
+      "generationFile": "exec-82d8bc08-33e3-4a67-9593-f757ac7c8cd5.png"
+    },
+    {
+      "id": "stomper",
+      "prompt": "A little cream and ginger cat standing on a short red brick cellar ledge, one dark wine-purple cellar arch behind. Crisp deliberately low-resolution pixel art like a small indie platformer.",
+      "finalPrompt": "Use case: stylized-concept. Asset type: ONE desktop game shortcut icon, square canvas, actual transparent background. Subject: A little cream and ginger cat standing on a short red brick cellar ledge, one dark wine-purple cellar arch behind. Crisp deliberately low-resolution pixel art like a small indie platformer. Centered isolated compact silhouette filling 80% of canvas, readable at 64x64 pixels. Modest actual indie-game desktop icon, intentionally uncomplicated and slightly scrappy, not a polished app-store logo. No lettering, no labels, no rounded-square badge, no frame, no watermark, no elaborate gloss. Keep all object edges inside canvas. Export with genuine transparent alpha.",
+      "finalAsset": "assets/games/stomper.webp",
+      "processing": "128px bounding box, transparent lossless WebP; nearest for cat, Lanczos for other images",
+      "generationFile": "exec-94ed5165-1e8c-4b34-a9da-8d41730a5c18.png"
+    },
+    {
+      "id": "tower",
+      "prompt": "A squat medieval stone defense tower with a red flag and two simple green terrain blocks, chunky isometric low-poly strategy game render, muted stone and moss palette.",
+      "finalPrompt": "Use case: stylized-concept. Asset type: ONE desktop game shortcut icon, square canvas, actual transparent background. Subject: A squat medieval stone defense tower with a red flag and two simple green terrain blocks, chunky isometric low-poly strategy game render, muted stone and moss palette. Centered isolated compact silhouette filling 80% of canvas, readable at 64x64 pixels. Modest actual indie-game desktop icon, intentionally uncomplicated and slightly scrappy, not a polished app-store logo. No lettering, no labels, no rounded-square badge, no frame, no watermark, no elaborate gloss. Keep all object edges inside canvas. Export with genuine transparent alpha.",
+      "finalAsset": "assets/games/tower.webp",
+      "processing": "128px bounding box, transparent lossless WebP; nearest for cat, Lanczos for other images",
+      "generationFile": "exec-11fb2c9b-3f7c-4089-aacc-98da96568683.png"
+    },
+    {
+      "id": "puzzle",
+      "prompt": "A simple luminous lime circuit path connecting three square copper nodes over a small dark green irregular circuit board. Flat abstract geometric puzzle-game art with a slightly rough handmade edge.",
+      "finalPrompt": "Use case: stylized-concept. Asset type: ONE desktop game shortcut icon, square canvas, actual transparent background. Subject: A simple luminous lime circuit path connecting three square copper nodes over a small dark green irregular circuit board. Flat abstract geometric puzzle-game art with a slightly rough handmade edge. Centered isolated compact silhouette filling 80% of canvas, readable at 64x64 pixels. Modest actual indie-game desktop icon, intentionally uncomplicated and slightly scrappy, not a polished app-store logo. No lettering, no labels, no rounded-square badge, no frame, no watermark, no elaborate gloss. Keep all object edges inside canvas. Export with genuine transparent alpha.",
+      "finalAsset": "assets/games/puzzle.webp",
+      "processing": "128px bounding box, transparent lossless WebP; nearest for cat, Lanczos for other images",
+      "generationFile": "exec-cf76a537-fd74-45ee-93b0-77f18f561a38.png"
+    }
+  ]
+}
