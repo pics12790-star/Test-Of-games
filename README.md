@@ -82,8 +82,9 @@ For the FPS size review, see [the full report](docs/FPS-SIZE-AUDIT.md) and [ever
 
 ## Desktop repository link and licenses
 
-Copy `.env.example` to `.env`, set `GITHUB_REPO_URL=https://github.com/your-name/your-repo`, then run `npm run build`. The GitHub desktop shortcut opens that URL in a new tab. Until it is configured, it explains how to set the link. Only this public URL is exported; other environment variables stay private. Do not put secrets in the URL.
+Copy `.env.example` to `.env`, set `GITHUB_REPO_URL=https://github.com/your-name/your-repo`, then run `npm run build`. The GitHub desktop shortcut opens that URL in a new tab. The shortcut defaults to https://github.com/spiderkd/Test-Of-games; the environment variable overrides it. Only this public URL is exported; other environment variables stay private. Do not put secrets in the URL.
 
 For Netlify or other build hosts, set `GITHUB_REPO_URL` in the build environment. For the included GitHub Pages workflow, add a repository Actions variable named `GITHUB_REPO_URL`. Rebuild/redeploy after changing it. `.env` and `.env.local` are ignored by Git.
 
 The Licenses desktop folder displays the bundled game, audio, asset, font and library notices, with read-only original texts and downloads. The overview retains unresolved permissions instead of assigning invented licenses.
+

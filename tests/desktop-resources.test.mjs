@@ -7,7 +7,7 @@ import {publicDesktopConfig,buildPublicDesktop} from '../tools/public-desktop.mj
 
 test('desktop configuration permits only public GitHub URLs and never exports secrets',()=>{
  assert.deepEqual(publicDesktopConfig({GITHUB_REPO_URL:' https://github.com/example/game ',PRIVATE_KEY:'secret'}),{githubRepoUrl:'https://github.com/example/game'});
- assert.deepEqual(publicDesktopConfig({}),{githubRepoUrl:''});
+ assert.deepEqual(publicDesktopConfig({}),{githubRepoUrl:'https://github.com/spiderkd/Test-Of-games'});
  for(const value of ['javascript:alert(1)','https://github.com.attacker.test/repo','http://github.com/a/b','https://user:pass@github.com/a/b'])assert.throws(()=>publicDesktopConfig({GITHUB_REPO_URL:value}));
 });
 test('desktop build reads .env, honors hosting overrides, and indexes every retained notice',async()=>{

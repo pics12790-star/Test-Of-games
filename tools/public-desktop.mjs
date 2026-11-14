@@ -3,7 +3,7 @@ import {join} from 'node:path';
 import {parseEnv} from 'node:util';
 
 export function publicDesktopConfig(environment={}){
- const githubRepoUrl=(environment.GITHUB_REPO_URL||'').trim();
+ const githubRepoUrl=(environment.GITHUB_REPO_URL||'https://github.com/spiderkd/Test-Of-games').trim();
  if(githubRepoUrl){
   const url=new URL(githubRepoUrl);
   if(url.protocol!=='https:'||url.hostname!=='github.com'||url.username||url.password||url.port)throw Error('GITHUB_REPO_URL must be an HTTPS github.com URL.');
