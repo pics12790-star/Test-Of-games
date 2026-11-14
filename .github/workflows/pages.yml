@@ -19,6 +19,8 @@ jobs:
       - run: npm run audit:repo
       - run: npm test
       - run: npm run build
+        env:
+          GITHUB_REPO_URL: ${{ vars.GITHUB_REPO_URL }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

@@ -1,3 +1,4 @@
+import {mountDesktopLinks} from './desktop-links.mjs';
 import {mountCuriosities} from './desktop-curiosities.mjs';
 import {createEnding} from './ending.mjs';
 import {icon,gameIcon,hydrate} from './icons.mjs';
@@ -91,3 +92,5 @@ const ending=createEnding({onReplay:id=>startLaunch(id),onGames:openFolder,onSta
 document.addEventListener('ending:ready',e=>{const {updated,revealed}=e.detail;$('#notification').hidden=ending.active;$('#open-notification').innerHTML='<strong>'+(updated?'Your profile has changed':revealed?'Your profile is ready':'All six games recorded')+'</strong><span>'+(updated?'Your latest replay is included.':revealed?'Your weighted report is waiting.':'One more run, or reveal the results?')+'</span><span class="notification-action">'+(revealed?'Open profile':'Reveal my results')+'</span>';$('#open-notification').onclick=()=>{if(revealed)ending.requestReveal();else ending.offer();};document.querySelector('.task-badge').hidden=false;});
 
 mountCuriosities({openWindow:appWindow,icon});
+
+void mountDesktopLinks({openWindow:appWindow,icon});

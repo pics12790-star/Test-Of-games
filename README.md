@@ -79,3 +79,11 @@ The terminal takeover is a website animation. Parody folders, browser searches a
 Use A/D or left/right arrows to move. W or Space jumps; tapping makes a short jump and holding makes a higher jump. S mirrors the down-arrow action (combine with jump to drop through supported platforms). Shift dash, R free level retry and Escape/menu behavior are unchanged.
 
 For the FPS size review, see [the full report](docs/FPS-SIZE-AUDIT.md) and [every file sorted by size](docs/FPS-ASSET-SIZES.csv). No FPS compression changes were applied by that audit.
+
+## Desktop repository link and licenses
+
+Copy `.env.example` to `.env`, set `GITHUB_REPO_URL=https://github.com/your-name/your-repo`, then run `npm run build`. The GitHub desktop shortcut opens that URL in a new tab. Until it is configured, it explains how to set the link. Only this public URL is exported; other environment variables stay private. Do not put secrets in the URL.
+
+For Netlify or other build hosts, set `GITHUB_REPO_URL` in the build environment. For the included GitHub Pages workflow, add a repository Actions variable named `GITHUB_REPO_URL`. Rebuild/redeploy after changing it. `.env` and `.env.local` are ignored by Git.
+
+The Licenses desktop folder displays the bundled game, audio, asset, font and library notices, with read-only original texts and downloads. The overview retains unresolved permissions instead of assigning invented licenses.

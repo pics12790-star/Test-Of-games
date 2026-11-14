@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "start": "node tools/serve.mjs",
-    "test": "node --test tests/session.test.mjs tests/collection-controls.test.mjs tests/kitchen-flow.test.mjs tests/wire-metrics.test.mjs tests/wire-production.test.mjs tests/tower-boss.test.mjs tests/tower-metrics.test.mjs tests/replay-analysis.test.mjs tests/scoring-policy.test.mjs tests/kitchen-metrics.test.mjs tests/kitchen-policy.test.mjs tests/racing-metrics.test.mjs tests/racing-policy.test.mjs tests/fps-metrics.test.mjs tests/fps-policy.test.mjs tests/cellar-metrics.test.mjs tests/cellar-policy.test.mjs tests/cellar-bridge.test.mjs tests/results-chart.test.mjs tests/metrics-report.test.mjs tests/ending.test.mjs",
+    "test": "node --test tests/session.test.mjs tests/collection-controls.test.mjs tests/kitchen-flow.test.mjs tests/wire-metrics.test.mjs tests/wire-production.test.mjs tests/tower-boss.test.mjs tests/tower-metrics.test.mjs tests/replay-analysis.test.mjs tests/scoring-policy.test.mjs tests/kitchen-metrics.test.mjs tests/kitchen-policy.test.mjs tests/racing-metrics.test.mjs tests/racing-policy.test.mjs tests/fps-metrics.test.mjs tests/fps-policy.test.mjs tests/cellar-metrics.test.mjs tests/cellar-policy.test.mjs tests/cellar-bridge.test.mjs tests/results-chart.test.mjs tests/metrics-report.test.mjs tests/ending.test.mjs tests/desktop-resources.test.mjs",
     "check:fps": "npm --prefix game-sources/fps run check",
     "preview": "npm start",
     "audit:build": "node tools/audit-build.mjs",

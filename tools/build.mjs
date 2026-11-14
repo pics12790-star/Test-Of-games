@@ -1,3 +1,4 @@
+import {buildPublicDesktop} from './public-desktop.mjs';
 import {brotliCompressSync,gzipSync,constants} from 'node:zlib';
 import { cp, mkdir, readFile, writeFile, readdir, access, mkdtemp, rm } from 'node:fs/promises';
 import { dirname, join, resolve, sep } from 'node:path';
@@ -26,6 +27,7 @@ async function scopeAssets(folder){
 await mkdir(out,{recursive:true});await cp(join(root,'site'),out,{recursive:true});
 for(const name of ['LICENSE.md','THIRD_PARTY_NOTICES.md','LICENSES'])await cp(join(root,name),join(out,name),{recursive:true});
 if(await exists(join(root,'LICENCES.md')))await cp(join(root,'LICENCES.md'),join(out,'LICENCES.md'));
+await buildPublicDesktop(root,out);
 const only=process.argv.slice(2);
 for(const slug of ['puzzle','tower','kitchen','racing','fps','stomper']){
   if(only.length && !only.includes(slug))continue;
