@@ -135,8 +135,10 @@ export function getLevelConfig(level, difficultyId = 'MEDIUM') {
   const loop = Math.floor((level - 1) / EnemyList.length);
   
   // Exponential scaling for infinite difficulty
-  const swarmDifficultyMult = Math.pow(cfg.swarmCountMultiplier, level - 1) * diff.enemyCountMult; 
-  const speedDifficultyMult = Math.pow(cfg.spawnSpeedMultiplier, level - 1) / diff.enemySpeedMult; // Lower interval means faster
+  // Rounds 4-6: ~11% higher enemy count and spawn rate
+  const lateRoundBoost = level >= 4 ? 1.11 : 1;
+  const swarmDifficultyMult = Math.pow(cfg.swarmCountMultiplier, level - 1) * diff.enemyCountMult * lateRoundBoost; 
+  const speedDifficultyMult = Math.pow(cfg.spawnSpeedMultiplier, level - 1) / diff.enemySpeedMult / lateRoundBoost; // Lower interval means faster
   
   // Controlled randomness: +/- 20% variance around a base value
   const vary = (val) => val * (0.8 + Math.random() * 0.4);
@@ -162,10 +164,10 @@ export function getLevelConfig(level, difficultyId = 'MEDIUM') {
   const swarmCount = Math.floor(vary(cfg.baseSwarmCount * swarmDifficultyMult));
   const swarmInterval = Math.max(cfg.minSwarmInterval, vary(cfg.baseSwarmInterval * speedDifficultyMult));
   
-  const coreCount = Math.floor(vary((cfg.baseCoreCount + level * cfg.coreCountLinear) * (1 + loop * cfg.loopDifficultyMultiplier) * diff.enemyCountMult));
+  const coreCount = Math.floor(vary((cfg.baseCoreCount + level * cfg.coreCountLinear) * (1 + loop * cfg.loopDifficultyMultiplier) * diff.enemyCountMult * lateRoundBoost));
   const coreInterval = Math.max(cfg.minCoreInterval, vary(cfg.baseCoreInterval * speedDifficultyMult));
   
-  const eliteCount = Math.floor(vary((cfg.baseEliteCount + level * cfg.eliteCountLinear) * (1 + loop * cfg.loopDifficultyMultiplier) * diff.enemyCountMult));
+  const eliteCount = Math.floor(vary((cfg.baseEliteCount + level * cfg.eliteCountLinear) * (1 + loop * cfg.loopDifficultyMultiplier) * diff.enemyCountMult * lateRoundBoost));
   const eliteInterval = Math.max(cfg.minEliteInterval, vary(cfg.baseEliteInterval * speedDifficultyMult));
 
   // --- WAVE 1: The Swarm ---

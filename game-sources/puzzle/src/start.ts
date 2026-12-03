@@ -44,7 +44,7 @@ const prepareGame = () => {
                 'Level '+(state.level+1)+' of '+gameData.levels.length+' · '+formatCircuitTime(elapsed())+' elapsed':
                 'Drag the plug from OUT, wrap every power node, then connect to IN.';
             elementById('saveNote').textContent=canResume||saved?'Cable route, progress and time saved on this device.':'Saved on this device.';
-            setCableInstruction('');updateCableFeedback(false);
+            setCableInstruction('');setLevelHint('','');updateCableFeedback(false);
             levelInfo.textContent=(state.finished?'9':String(state.level+1))+' / '+gameData.levels.length;
             updateStudioProgress(state.level,state.results);
             showTime();
@@ -58,7 +58,14 @@ const prepareGame = () => {
             resetBtn.disabled=skipBtn.disabled=false;saveExitBtn.disabled=false;
             levelInfo.textContent=(currentLevel+1)+' / '+gameData.levels.length;
             updateStudioProgress(currentLevel,state.results);
-            setCableInstruction(currentLevel===0?'Wrap both power nodes, then take the brass plug to IN.' :
+            const levelHints: Record<number, [string, string]> = {
+                0: ['Level 1 · Cables', 'Drag the plug from OUT, wrap around both power nodes, and connect to IN. Bare copper cannot cross itself.'],
+                1: ['Level 2 · Fans', 'Keep the cable clear of the spinning fan blades—touching a blade rim causes a fault.'],
+                2: ['Level 3 · INS Reels', 'Wrap an INS reel to toggle a protective sleeve. Sleeved wire can cross other cables, but still avoid blades.']
+            };
+            const hint = levelHints[currentLevel];
+            setLevelHint(hint ? hint[0] : '', hint ? hint[1] : '');
+            setCableInstruction(hint ? hint[1] :
                 gameData.levels[currentLevel].isolators.length?'Wrap an INS reel to switch between bare copper and a protective sleeve.':'Keep the bare copper clear of other cables and blade rims.');
             const finishLevel = (skipped = false) => {
                 if(completed)return;

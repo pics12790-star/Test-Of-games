@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=2]
+[gd_scene load_steps=8 format=2]
 
 [ext_resource path="res://World/TileMap.tscn" type="PackedScene" id=1]
 [ext_resource path="res://Camera/Anchor2D.tscn" type="PackedScene" id=2]
@@ -6,6 +6,7 @@
 [ext_resource path="res://Enemy/EnemyBigBounce.tscn" type="PackedScene" id=4]
 [ext_resource path="res://World/Spikes.tscn" type="PackedScene" id=5]
 [ext_resource path="res://World/Goal.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Fonts/FontSmallResource.tres" type="DynamicFont" id=7]
 
 [node name="Level" type="Node2D"]
 
@@ -122,3 +123,14 @@ position = Vector2( 24, -216 )
 
 [node name="Spikes19" parent="." instance=ExtResource( 5 )]
 position = Vector2( 8, -216 )
+
+[node name="Label" type="Label" parent="."]
+margin_left = 56.0
+margin_top = -96.0
+margin_right = 184.0
+margin_bottom = -56.0
+custom_fonts/font = ExtResource( 7 )
+text = "Spring bugs launch you much higher when stomped."
+align = 1
+valign = 1
+autowrap = true

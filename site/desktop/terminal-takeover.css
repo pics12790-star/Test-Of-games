@@ -10,13 +10,63 @@
 
 /* Keep the actual desktop visible while the first process wakes up. */
 #takeover-ending:has(.terminal-takeover){background:transparent}
-#takeover-ending .terminal-takeover{background:#0004;transition:background-color 1.6s ease-out}
-#takeover-ending .terminal-takeover[data-phase="intro"]{background:transparent}
+#takeover-ending .terminal-takeover{background:transparent}
 #takeover-ending .terminal-takeover[data-phase="intro"][data-intro-step="waiting"]{cursor:progress}
-#takeover-ending .terminal-takeover[data-phase="intro"] .takeover-noise,#takeover-ending .terminal-takeover[data-phase="intro"] .takeover-scanlines{opacity:0}
-body.intrusion-running #desktop,body.intrusion-running>.taskbar,body.intrusion-running>.winbox,body.intrusion-running>.notification{transition:filter 1.6s ease-out}
-body.intrusion-intro #desktop,body.intrusion-intro>.taskbar,body.intrusion-intro>.winbox,body.intrusion-intro>.notification{filter:none!important}
+body.intrusion-running #desktop,body.intrusion-running>.taskbar,body.intrusion-running>.winbox,body.intrusion-running>.notification{filter:none!important}
 #takeover-ending .terminal-takeover[data-phase="intro"] .takeover-window{border-color:#405f43;box-shadow:0 12px 35px #0005}
 #takeover-ending .terminal-takeover[data-phase="intro"] .takeover-output{font-size:12px;line-height:1.7;text-shadow:none}
 #takeover-ending .terminal-takeover[data-phase="compromised"],#takeover-ending .terminal-takeover[data-phase="fragments"],#takeover-ending .terminal-takeover[data-phase="blackout"]{background:#000;transition:none}
 @media(prefers-reduced-motion:reduce){body.intrusion-running #desktop,body.intrusion-running>.taskbar,body.intrusion-running>.winbox,body.intrusion-running>.notification,#takeover-ending .terminal-takeover{transition:none}}
+/* Trading-Card Holo Scorecard on Clean White Stage */
+.ending-layer:has(.tc-report){background:#ffffff!important}
+#takeover-ending .tc-report{max-width:1120px;padding:28px 32px 48px;color:#1b1340;font-family:'Segoe UI',system-ui,sans-serif}
+#takeover-ending .tc-report .intercept-report-header{padding-bottom:16px;border-bottom:1px solid #e6e8f0;gap:16px}
+#takeover-ending .tc-report h1{color:#1b1340;letter-spacing:-.02em;font-weight:800;font-size:32px}
+#takeover-ending .tc-report .dossier-actions{display:flex;flex-wrap:wrap;gap:8px}
+#takeover-ending .tc-report .dossier-actions button{padding:8px 14px;border-radius:10px;font-size:13px;font-weight:600;border:1.5px solid #d9dceb;background:#fff;color:#1b1340;display:inline-flex;align-items:center;gap:6px;cursor:pointer;transition:transform .12s,border-color .15s,background .15s}
+#takeover-ending .tc-report .dossier-actions button:hover{background:#f6f7fb;border-color:#ff9f1c;transform:translateY(-1px)}
+#takeover-ending .tc-report .dossier-actions .return-games{background:linear-gradient(135deg,#ff3d81,#ff9f1c);border-color:transparent;color:#fff}
+#takeover-ending .tc-report .dossier-actions .return-games:hover{filter:brightness(1.06)}
+#takeover-ending .scorecard-grid{display:grid;grid-template-columns:minmax(360px,1.05fr) minmax(0,440px);gap:40px;margin-top:28px;align-items:center}
+#takeover-ending .tc-stage{perspective:1500px;display:flex;justify-content:center;padding:36px 24px}
+#takeover-ending .tc-card{position:relative;width:350px;max-width:100%;aspect-ratio:5/7;border-radius:18px;padding:10px;background:linear-gradient(135deg,#ffe14d,#ff9f1c 45%,#ff3d81);box-shadow:0 18px 42px rgba(0,0,0,.45);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .28s cubic-bezier(.22,1,.36,1);will-change:transform;overflow:hidden}
+#takeover-ending .tc-card.is-active{transition:transform .08s linear}
+#takeover-ending .tc-cream{height:100%;display:flex;flex-direction:column;gap:10px;border-radius:10px;background:#fff8e7;padding:13px;color:#1b1340}
+#takeover-ending .tc-head{display:flex;align-items:baseline;justify-content:space-between}
+#takeover-ending .tc-brand{font-size:18px;font-weight:800;line-height:1;letter-spacing:-.02em}
+#takeover-ending .tc-overall{font-size:13px;font-weight:700;color:#1b1340}
+#takeover-ending .tc-overall b{font-size:24px;font-weight:800;color:#ff3d81}
+#takeover-ending .tc-arena{flex:1;min-height:0;border-radius:8px;border:3px solid #ffe14d;background:#1b1340;display:grid;place-items:center;padding:4px}
+#takeover-ending .tc-radar{width:100%;height:100%;display:block}
+#takeover-ending .tc-pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center;font-size:11px;font-weight:700;color:#fff}
+#takeover-ending .tc-pill{border-radius:6px;padding:5px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#takeover-ending .tc-holo{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:0;background-image:repeating-linear-gradient(115deg,#ff7773 0%,#ffed5f 15%,#a8ff5f 30%,#83fff7 45%,#7894ff 60%,#d875ff 75%,#ff7773 90%);background-size:200% 200%;background-position:var(--hx,50%) 50%;-webkit-mask-image:radial-gradient(circle at var(--px,50%) var(--py,50%),#000 0%,rgba(0,0,0,.6) 32%,transparent 62%);mask-image:radial-gradient(circle at var(--px,50%) var(--py,50%),#000 0%,rgba(0,0,0,.6) 32%,transparent 62%);transition:opacity .2s ease}
+#takeover-ending .tc-card.is-active .tc-holo{opacity:.7}
+#takeover-ending .tc-glare{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;opacity:0;background-image:radial-gradient(circle at var(--px,50%) var(--py,50%),rgba(255,255,255,.7) 0%,rgba(255,225,77,.25) 28%,transparent 56%);transition:opacity .2s ease}
+#takeover-ending .tc-card.is-active .tc-glare{opacity:.6}
+#takeover-ending .scorecard-side{display:flex;flex-direction:column}
+#takeover-ending .scorecard-side .signal-tabs{display:grid;grid-template-columns:1fr;gap:8px}
+#takeover-ending .tc-report .score-row{display:flex;align-items:center;gap:12px;background:#f8f9fc;border:1.5px solid #e3e6f0;border-radius:12px;color:#1b1340;padding:10px 14px}
+#takeover-ending .tc-report .score-row img{width:28px;height:28px;flex:none;object-fit:contain}
+#takeover-ending .tc-report .score-row span{flex:1;min-width:0;font-size:13.5px;font-weight:700;color:#1b1340}
+#takeover-ending .tc-report .score-row span small{display:block;color:#656b85;font-size:11.5px;font-weight:500;margin-top:2px}
+#takeover-ending .tc-report .score-row b{font:800 18px/1 Consolas,monospace;color:#ff3d81;text-align:right}
+#takeover-ending .tc-report .score-row b small{display:block;color:#656b85;font:600 10px/1 'Segoe UI',sans-serif;margin-top:3px}
+#takeover-ending .tc-report .signal-reading{background:#f8f9fc;border:1.5px solid #e3e6f0;border-radius:12px;padding:14px 16px;color:#1b1340}
+#takeover-ending .tc-report .signal-title{margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid #e5e8f0}
+#takeover-ending .tc-report .signal-title h2{color:#1b1340;font-size:17px}
+#takeover-ending .tc-report .signal-title span{color:#0f9d8f;font-weight:700;font-size:12px}
+#takeover-ending .tc-report .signal-strength{margin-bottom:10px}
+#takeover-ending .tc-report .signal-strength span{color:#656b85;font-size:11px}
+#takeover-ending .tc-report .signal-strength h3{color:#ff3d81;font-size:14.5px;margin:2px 0}
+#takeover-ending .tc-report .signal-strength p{color:#494e69;font-size:12px;margin:0}
+#takeover-ending .tc-report .signal-bars{gap:7px}
+#takeover-ending .tc-report .signal-bars div{font-size:12px}
+#takeover-ending .tc-report .signal-bars i{background:#e4e7f2;height:6px}
+#takeover-ending .tc-report .signal-bars u{background:linear-gradient(90deg,#2ec4b6,#ff3d81)}
+#takeover-ending .tc-report .attempt-comparison{margin-top:10px;padding-top:10px;border-color:#e5e8f0;gap:8px}
+#takeover-ending .tc-report .attempt-comparison dt{color:#656b85;font-size:11px}
+#takeover-ending .tc-report .attempt-comparison dd{color:#1b1340;font-size:15px}
+#takeover-ending .tc-report .signal-evidence{margin:8px 0 0;font-size:11.5px;color:#656b85}
+@media(max-width:900px){#takeover-ending .scorecard-grid{grid-template-columns:1fr;gap:20px}#takeover-ending .tc-stage{padding:16px 8px}}
+@media(prefers-reduced-motion:reduce){#takeover-ending .tc-card{transform:none;transition:none}}

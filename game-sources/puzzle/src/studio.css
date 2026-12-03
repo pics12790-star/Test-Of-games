@@ -39,6 +39,10 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e6
 .board{position:relative;aspect-ratio:16/9;background:#245c62 url('assets/submarine-hull.webp') center/100% 100%}
 #content{position:absolute;inset:0}
 #content canvas{display:block;width:100%;height:100%;touch-action:none}
+.level-hint{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:10px;max-width:min(86%,740px);padding:6px 13px;background:#0c130fd9;border:1px solid #94875f;border-radius:3px;color:#ded8b7;font-size:14px;line-height:1.25;pointer-events:none;box-shadow:0 3px 12px #00000073}
+.level-hint strong{flex:none;padding:2px 7px;background:#23392d;border:1px solid #a89b66;border-radius:2px;font:400 12px/1.1 Instrument,monospace;letter-spacing:.04em;text-transform:uppercase;color:#e9dcb2}
+.level-hint span{color:#dedbc3}
+#game:not([data-mode=playing]) .level-hint{display:none}
 .welcome{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px;color:#eee4bd}
 .welcome h1{font:600 36px/1.1 Console,sans-serif;margin:0 0 12px;text-wrap:balance}
 .welcome p{max-width:31em;font-size:20px;color:#e3dfc9;margin:0 0 24px}
@@ -100,7 +104,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e6
 .wire-sample{width:clamp(31px,9cqh,57px)}
 @media(max-width:1150px) and (min-width:951px){.info-panel{padding-inline:3px}.info-panel h2{font-size:19px;margin-bottom:5px}.node-guide{gap:4px}.node-guide b,.wire-guide b{font-size:14px}.node-guide p,.wire-guide p{font-size:11.5px;line-height:1.1}.node-guide li,.wire-guide>div{gap:5px}.wire-guide{padding-top:8px}.wire-guide>div{margin-top:6px}.wire-guide h2{margin-bottom:3px}.legend-node{width:30px;height:30px}.wire-sample{width:29px}}
 @media(max-width:950px){.info-panel h2{font-size:22px;margin-bottom:13px}.node-guide{gap:12px}.legend-node{width:44px;height:44px}.node-guide b,.wire-guide b{font-size:18px}.node-guide p,.wire-guide p{font-size:14px}.wire-guide{padding-top:14px;margin-top:20px}.wire-guide>div{margin-top:12px}.wire-guide h2{margin-bottom:10px}.wire-sample{width:40px}}
-@media(max-width:500px){.legend-node{width:34px;height:34px}.node-guide b,.wire-guide b{font-size:16px}.node-guide p,.wire-guide p{font-size:13px}.wire-sample{width:30px}}
+@media(max-width:500px){.legend-node{width:34px;height:34px}.node-guide b,.wire-guide b{font-size:16px}.node-guide p,.wire-guide p{font-size:13px}.wire-sample{width:30px}.level-hint{top:6px;gap:7px;max-width:94%;padding:4px 8px;font-size:11.5px}.level-hint strong{font-size:10px;padding:2px 5px}}
 .menu-options{display:none;position:static;width:100%;gap:7px;margin-top:7px}
 #deskMenu[data-open=true] .menu-options{display:grid}
 #deskMenu[data-open=true] .menu-options button{position:static;height:clamp(36px,10cqh,78px);min-height:36px;aspect-ratio:auto;font-size:20px;box-shadow:none}

@@ -77,6 +77,14 @@ const updateStudioProgress = (current: number, results: CircuitResult[]) => {
 };
 let cableInstruction = '';
 let cableFaultState: boolean | undefined;
+const levelHintElement = elementById('levelHint');
+const levelHintTag = elementById('levelHintTag');
+const levelHintText = elementById('levelHintText');
+const setLevelHint = (tag: string, text: string) => {
+    levelHintTag.textContent = tag;
+    levelHintText.textContent = text;
+    levelHintElement.hidden = !text;
+};
 const setCableInstruction = (text: string) => {cableInstruction=text;cableFaultState=undefined;statusText.textContent=text;statusText.classList.remove('fault-text');};
 const updateCableFeedback = (fault: boolean) => {
     if(cableFaultState===fault)return;
