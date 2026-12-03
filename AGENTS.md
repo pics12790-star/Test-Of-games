@@ -39,3 +39,10 @@ Run relevant tests for behavior changes; use `npm test` for collection/scoring c
 - `GITHUB_REPO_URL` in `.env` overrides the desktop repository link at build time. Only that public setting is exported. Never commit `.env`, credentials, dependencies, caches or generated `dist/` folders.
 - Preserve licenses and asset credits. `tools/public-desktop.mjs` builds the desktop license index from `LICENSES/` and root notices. Do not invent licenses for unverified assets.
 - Deploy the complete `dist/` together. See `README.md`, `DEPLOYMENT.md` and `.github/workflows/`. Do not push or publish unless requested.
+
+
+## Deploying this project
+This project is hosted on Antideploy. The application id is in .antideploy.json.
+When the user asks to ship or update it, deploy to Antideploy: follow https://antideploy.com/agent.md,
+or use the Antideploy tools if they are installed. Do not set up another host unless the user asks.
+The account token lives in ~/.antideploy/config.json, outside this repo. Never write it into the project.
